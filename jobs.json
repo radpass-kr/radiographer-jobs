@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 13:46",
+  "updated": "2026-11-29 21:23",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -26,7 +26,9 @@
     "원광대학교 산본병원": "https://www.wmcsb.co.kr/",
     "충청북도청주의료원": "https://www.cjmc.or.kr/n_sub3_2_list.php?mm=3",
     "경상북도김천의료원": "https://gcmc.recruiter.co.kr/career/home",
-    "충남대학교병원": "https://cnuhinsa.recruiter.co.kr/career/home"
+    "충남대학교병원": "https://cnuhinsa.recruiter.co.kr/career/home",
+    "강원특별자치도원주의료원": "https://www.kwmc.or.kr/comm/recruit.html",
+    "건국대학교병원": "https://www.kuh.ac.kr/recruit/apply/noticeList.do"
   },
   "jobs": [
     {
@@ -197,7 +199,19 @@
       "start": "2026-11-22",
       "deadline": "2026-12-03",
       "note": "접수 시작일·마감 시각은 원문 확인",
-      "url": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90%EA%B5%AC%EB%A6%AC%EB%B3%91%EC%9B%90+%EB%B0%A9%EC%82%AC%EC%84%A0%EC%82%AC"
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55622423"
+    },
+    {
+      "org": "부산대학교병원",
+      "kind": "대학병원",
+      "field": "보건직(방사선사) 등 2026년도 일반직 신규직원 블라인드 공개채용",
+      "type": "정규직",
+      "region": "부산",
+      "place": "부산 서구",
+      "start": "2026-11-19",
+      "deadline": "2026-12-03",
+      "note": "여러 직종 통합 공고(간호·행정·보건직 33명) · 방사선사 인원은 원문 확인 · 영어성적 필요 · 홈페이지 지원",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611190000039"
     },
     {
       "org": "고려대학교 안산병원",
@@ -248,6 +262,30 @@
       "field": "영상의학실 방사선사 (근무기간 채용시~2027.04.30)",
       "note": "원광대학교 부속 · 1명 · 휴직자 복귀 시 계약 종료 · 홈페이지 온라인 접수·이메일 · 마감 시각은 원문 확인",
       "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=270"
+    },
+    {
+      "org": "충청북도청주의료원",
+      "kind": "의료원",
+      "field": "방사선사 (사무원·보건의료정보관리사와 통합 채용공고)",
+      "type": "계약직",
+      "region": "충북",
+      "place": "충북 청주시 서원구",
+      "start": "2026-11-27",
+      "deadline": "2026-12-07",
+      "note": "여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 우편접수",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689689"
+    },
+    {
+      "org": "강원특별자치도원주의료원",
+      "kind": "의료원",
+      "field": "보건직 8급 방사선사 (신규직원 채용공고 제2026-151호)",
+      "type": "정규직",
+      "region": "강원",
+      "place": "강원 원주시",
+      "start": "2026-11-27",
+      "deadline": "2026-12-07",
+      "note": "오후 5시 30분 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 온라인 접수(kwmc.recruiter.co.kr)",
+      "url": "https://www.kwmc.or.kr/comm/recruit.html?gnb=5&snb=2&tnb=&srch_t=&srch_k=&page=1&pgcode=&b_code=recruit&b_name=&pview=&srch_gubun=0&srch_year=2026&boardpage=read&b_num=27053"
     },
     {
       "org": "충남대학교병원",
