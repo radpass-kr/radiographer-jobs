@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 14:50",
+  "updated": "2026-11-30 14:55",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -29,7 +29,8 @@
     "충남대학교병원": "https://cnuhinsa.recruiter.co.kr/career/home",
     "강원특별자치도원주의료원": "https://www.kwmc.or.kr/comm/recruit.html",
     "건국대학교병원": "https://www.kuh.ac.kr/recruit/apply/noticeList.do",
-    "가천대길병원": "https://gilhospital.recruiter.co.kr/"
+    "가천대길병원": "https://gilhospital.recruiter.co.kr/",
+    "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90"
   },
   "jobs": [
     {
@@ -241,6 +242,19 @@
       "field": "영상의학실 방사선사 (근무기간 채용시~2027.04.30)",
       "note": "원광대학교 부속 · 1명 · 휴직자 복귀 시 계약 종료 · 홈페이지 온라인 접수·이메일 · 마감 시각은 원문 확인",
       "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=270"
+    },
+    {
+      "org": "울산대학교병원",
+      "kind": "대학병원",
+      "field": "방사선사 (교대근무 E·N, 계약직 약 12개월)",
+      "type": "계약직",
+      "sub": "휴직 대체",
+      "region": "울산",
+      "place": "울산 동구",
+      "start": "2026-11-30",
+      "deadline": "2026-12-06",
+      "note": "밤 11시 59분 마감 · 근무 E 17:00~01:00 / N 01:00~09:00 · 휴직기간에 따라 근무기간 변동 · 관련업무 경력자·취업지원대상자·장애인 우대 · 서류발표일(12/3)이 마감보다 앞서 표기되어 일정은 원문 확인 · 접수 시작일·부서는 원문 확인 · 입사지원 메뉴에서 확인",
+      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90"
     },
     {
       "org": "충청북도청주의료원",
