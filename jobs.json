@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 14:55",
+  "updated": "2026-11-30 15:00",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -30,7 +30,8 @@
     "강원특별자치도원주의료원": "https://www.kwmc.or.kr/comm/recruit.html",
     "건국대학교병원": "https://www.kuh.ac.kr/recruit/apply/noticeList.do",
     "가천대길병원": "https://gilhospital.recruiter.co.kr/",
-    "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90"
+    "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
+    "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
   },
   "jobs": [
     {
@@ -192,6 +193,19 @@
       "deadline": "2026-12-03",
       "note": "오후 5시 마감 · 방사선사 면허 소지자 · 장애인·보훈대상자 관계법에 따라 우대 · 홈페이지 온라인 접수",
       "url": "https://gilhospital.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273848"
+    },
+    {
+      "org": "순천향대학교 구미병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (일반·응급실 촬영, MRI)",
+      "type": "계약직",
+      "region": "경북",
+      "place": "경북 구미시",
+      "dept": "영상의학과",
+      "start": "2026-11-30",
+      "deadline": "2026-12-03",
+      "note": "오후 2시 마감 · 야간근무(당직) 가능자 · 인원 'O명' 표기 · 보훈·장애 대상자 우대 · 공고 문서번호 총무팀 2026-86호 · 순천향대 채용 홈페이지 구미병원 탭에서 확인",
+      "url": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
     },
     {
       "org": "고려대학교 안산병원",
