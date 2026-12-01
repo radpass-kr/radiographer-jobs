@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 13:47",
+  "updated": "2026-12-01 21:50",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -233,6 +233,19 @@
       "deadline": "2026-12-07",
       "note": "오후 5시 30분 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 온라인 접수(kwmc.recruiter.co.kr)",
       "url": "https://www.kwmc.or.kr/comm/recruit.html?gnb=5&snb=2&tnb=&srch_t=&srch_k=&page=1&pgcode=&b_code=recruit&b_name=&pview=&srch_gubun=0&srch_year=2026&boardpage=read&b_num=27053"
+    },
+    {
+      "org": "강북삼성병원",
+      "kind": "대학병원",
+      "field": "수원종합건진센터 방사선사",
+      "type": "계약직",
+      "region": "경기",
+      "place": "수원종합건진센터",
+      "dept": "건강검진",
+      "start": "2026-12-01",
+      "deadline": "2026-12-10",
+      "note": "계약기간 2027.11.30까지(최대 2년) · 흉부·골밀도·유방·ABUS·CT·MR·PET-CT 등 · 마감 시각 미기재",
+      "url": "https://kbsmcrecruit.ninehire.site/job_posting/5xpimMKw"
     },
     {
       "org": "충남대학교병원",
