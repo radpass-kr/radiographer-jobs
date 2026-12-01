@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 21:50",
+  "updated": "2026-12-02 07:46",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -34,30 +34,6 @@
     "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
   },
   "jobs": [
-    {
-      "org": "인제대학교 일산백병원",
-      "kind": "대학병원",
-      "field": "영상의학과 방사선사 (신규)",
-      "type": "정규직",
-      "region": "경기",
-      "place": "경기 고양시 일산서구",
-      "start": "2026-11-11",
-      "deadline": "2026-12-01",
-      "note": "마감 시각은 원문 확인",
-      "url": "https://ilsan.paik.ac.kr/ilsan/user/job/list.do?menuNo=900101"
-    },
-    {
-      "org": "경희의료원",
-      "kind": "대학병원",
-      "field": "건강증진센터 오전근무 방사선사 (신입)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 동대문구",
-      "start": "2026-11-25",
-      "deadline": "2026-12-01",
-      "note": "근무기간 협의 · 조기 마감 가능",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000892"
-    },
     {
       "org": "고려대학교 안암병원",
       "kind": "대학병원",
