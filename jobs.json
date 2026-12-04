@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 13:46",
+  "updated": "2026-12-04 16:10",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -31,7 +31,8 @@
     "건국대학교병원": "https://www.kuh.ac.kr/recruit/apply/noticeList.do",
     "가천대길병원": "https://gilhospital.recruiter.co.kr/",
     "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
-    "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
+    "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList",
+    "가톨릭대학교 인천성모병원": "https://cmcism.recruiter.co.kr/career/home"
   },
   "jobs": [
     {
@@ -57,6 +58,20 @@
       "deadline": "2026-12-06",
       "note": "수습기간 3개월 · 홈페이지 지원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665060"
+    },
+    {
+      "org": "울산대학교병원",
+      "kind": "대학병원",
+      "field": "응급촬영실 방사선사 (교대근무 E·N, 약 12개월)",
+      "type": "임시직",
+      "sub": "휴직 대체",
+      "region": "울산",
+      "place": "울산 동구",
+      "start": "2026-11-30",
+      "deadline": "2026-12-06",
+      "note": "밤 11시 59분 마감 · E 17:00~01:00 / N 01:00~09:00, 토·일 교대 · 일반 X-ray·C-Arm·Portable 등 야간업무 · 휴직기간에 따라 근무기간 변동 · 관련업무 경력자·취업지원대상자·장애인 우대 · 서류발표일(12/3)이 마감보다 앞서 표기되어 일정은 원문 확인 · 입사지원 메뉴에서 확인",
+      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
+      "dept": "영상의학과"
     },
     {
       "org": "원광대학교 산본병원",
@@ -85,30 +100,17 @@
       "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=270"
     },
     {
-      "org": "울산대학교병원",
+      "org": "가톨릭대학교 서울성모병원",
       "kind": "대학병원",
-      "field": "응급촬영실 방사선사 (교대근무 E·N, 약 12개월)",
-      "type": "임시직",
-      "sub": "휴직 대체",
-      "region": "울산",
-      "place": "울산 동구",
-      "start": "2026-11-30",
-      "deadline": "2026-12-06",
-      "note": "밤 11시 59분 마감 · E 17:00~01:00 / N 01:00~09:00, 토·일 교대 · 일반 X-ray·C-Arm·Portable 등 야간업무 · 휴직기간에 따라 근무기간 변동 · 관련업무 경력자·취업지원대상자·장애인 우대 · 서류발표일(12/3)이 마감보다 앞서 표기되어 일정은 원문 확인 · 입사지원 메뉴에서 확인",
-      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
-      "dept": "영상의학과"
-    },
-    {
-      "org": "충청북도청주의료원",
-      "kind": "의료원",
-      "field": "방사선사 (사무원·보건의료정보관리사와 통합 채용공고)",
+      "field": "방사선종양학팀 방사선직 (계약직 공개채용)",
       "type": "계약직",
-      "region": "충북",
-      "place": "충북 청주시 서원구",
-      "start": "2026-11-27",
+      "region": "서울",
+      "place": "서울 서초구",
+      "dept": "방사선종양학과",
+      "start": "2026-12-01",
       "deadline": "2026-12-07",
-      "note": "여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 우편접수",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689689"
+      "note": "오후 2시 마감 · 1년 단위 계약(최대 2년) · 입사 2027-01-01 예정",
+      "url": "https://recruit.cmcnu.or.kr/cmcseoul/application/appView.do?seq_no=16697&cPage=1"
     },
     {
       "org": "강원특별자치도원주의료원",
@@ -123,17 +125,16 @@
       "url": "https://www.kwmc.or.kr/comm/recruit.html?gnb=5&snb=2&tnb=&srch_t=&srch_k=&page=1&pgcode=&b_code=recruit&b_name=&pview=&srch_gubun=0&srch_year=2026&boardpage=read&b_num=27053"
     },
     {
-      "org": "가톨릭대학교 서울성모병원",
-      "kind": "대학병원",
-      "field": "방사선종양학팀 방사선직 (계약직 공개채용)",
+      "org": "충청북도청주의료원",
+      "kind": "의료원",
+      "field": "방사선사 (사무원·보건의료정보관리사와 통합 채용공고)",
       "type": "계약직",
-      "region": "서울",
-      "place": "서울 서초구",
-      "dept": "방사선종양학과",
-      "start": "2026-12-01",
+      "region": "충북",
+      "place": "충북 청주시 서원구",
+      "start": "2026-11-27",
       "deadline": "2026-12-07",
-      "note": "오후 2시 마감 · 1년 단위 계약(최대 2년) · 입사 2027-01-01 예정",
-      "url": "https://recruit.cmcnu.or.kr/cmcseoul/application/appView.do?seq_no=16697&cPage=1"
+      "note": "여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 우편접수",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689689"
     },
     {
       "org": "강북삼성병원",
@@ -160,6 +161,19 @@
       "note": "오후 5시 마감 · 여러 직종 통합 공고(13명) · 방사선사 2명 · 계약기간 임용일로부터 1년 · 블라인드 채용(서류·필기·면접) · 홈페이지 온라인 접수",
       "url": "https://cnuhinsa.recruiter.co.kr/career/jobs/135821",
       "dept": "방사선종양학과"
+    },
+    {
+      "org": "가톨릭대학교 여의도성모병원",
+      "kind": "대학병원",
+      "field": "산부인과 초음파실(영상의학팀) 방사선직 (계약직 12개월)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "dept": "초음파",
+      "start": "2026-12-01",
+      "deadline": "2026-12-15",
+      "note": "마감 시각 23:50(원문 표기 혼재, 원문 확인) · 임용일 협의",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714728"
     },
     {
       "org": "영남대학교영천병원",
