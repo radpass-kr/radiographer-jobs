@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 21:53",
+  "updated": "2026-12-05 07:48",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -37,16 +37,18 @@
   },
   "jobs": [
     {
-      "org": "고려대학교 안산병원",
+      "org": "가톨릭대학교 인천성모병원",
       "kind": "대학병원",
-      "field": "영상의학과 방사선사 (12개월)",
+      "field": "영상의학팀 방사선직 휴직대체",
       "type": "계약직",
-      "sub": "육아휴직 대체",
-      "region": "경기",
-      "place": "경기 안산시",
-      "start": "2026-11-04",
-      "deadline": "2026-12-04",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50306268"
+      "sub": "휴직대체",
+      "region": "인천",
+      "place": "인천 부평구",
+      "dept": "영상의학과",
+      "start": "2026-11-27",
+      "deadline": "2026-12-06",
+      "note": "휴직대체 기간은 원문 확인",
+      "url": "https://freehire.me/jobs/gatolrigdaehaggyoinceonseongmobyeongweon-yeongsangyihagtim-bangsaseonjig-hyujigdaece-mojib-ju-keorieones-x7y3fkgx"
     },
     {
       "org": "경상북도김천의료원",
@@ -164,6 +166,19 @@
       "url": "https://kbsmcrecruit.ninehire.site/job_posting/5xpimMKw"
     },
     {
+      "org": "강원특별자치도강릉의료원",
+      "kind": "의료원",
+      "field": "보건직 8급 방사선사",
+      "type": "정규직",
+      "region": "강원",
+      "place": "강원 강릉시",
+      "dept": "영상의학과",
+      "start": "2026-12-01",
+      "deadline": "2026-12-11",
+      "note": "3교대 근무 가능자 · 방문·우편 접수 · 의료원 홈페이지 채용공고 참조",
+      "url": "https://freehire.me/jobs/bogeonjig-8geub-bangsaseonsa-caeyong-gonggo-gangweonteugbyeoljacidogangreungyiryoweon-sqb67nto"
+    },
+    {
       "org": "삼성서울병원",
       "kind": "대학병원",
       "field": "산부인과 계약직 방사선사 (산부인과 초음파 검사, 계약기간 1년)",
@@ -201,6 +216,20 @@
       "deadline": "2026-12-15",
       "note": "마감 시각 23:50(원문 표기 혼재, 원문 확인) · 임용일 협의",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714728"
+    },
+    {
+      "org": "국립중앙의료원",
+      "kind": "의료원",
+      "field": "계약직 방사선사-대체인력 (영상의학과)",
+      "type": "계약직",
+      "sub": "대체인력",
+      "region": "서울",
+      "place": "서울 중구 을지로",
+      "dept": "영상의학과",
+      "start": "2026-12-04",
+      "deadline": "2026-12-17",
+      "note": "접수 시작일·계약기간은 원문 확인",
+      "url": "https://freehire.me/jobs/gyeyagjig-bangsaseonsa-daeceinryeog-yeongsangyihaggwa-caeyong-gugribjungangyiryoweon-m3gfkgy2"
     },
     {
       "org": "영남대학교영천병원",
