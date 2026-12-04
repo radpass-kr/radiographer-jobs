@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 16:10",
+  "updated": "2026-12-04 21:53",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -32,7 +32,8 @@
     "가천대길병원": "https://gilhospital.recruiter.co.kr/",
     "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
     "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList",
-    "가톨릭대학교 인천성모병원": "https://cmcism.recruiter.co.kr/career/home"
+    "가톨릭대학교 인천성모병원": "https://cmcism.recruiter.co.kr/career/home",
+    "영남대학교의료원": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20"
   },
   "jobs": [
     {
@@ -58,6 +59,19 @@
       "deadline": "2026-12-06",
       "note": "수습기간 3개월 · 홈페이지 지원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665060"
+    },
+    {
+      "org": "영남대학교의료원",
+      "kind": "대학병원",
+      "field": "방사선사 휴직대체 (기간제계약직 모집 공고)",
+      "type": "기간제",
+      "sub": "휴직대체",
+      "region": "대구",
+      "place": "대구 남구 영남대학교병원",
+      "start": "2026-11-30",
+      "deadline": "2026-12-06",
+      "note": "오후 3시 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인(모집분야별 마감일 상이할 수 있음)",
+      "url": "https://freehire.me/jobs/yeongnamdaehaggyoyiryoweon-giganjegyeyagjig-mojib-gonggo-yeongnamdaehaggyoyiryoweon-nk3dyfxo"
     },
     {
       "org": "울산대학교병원",
@@ -148,6 +162,19 @@
       "deadline": "2026-12-10",
       "note": "계약기간 2027.11.30까지(최대 2년) · 흉부·골밀도·유방·ABUS·CT·MR·PET-CT 등 · 마감 시각 미기재",
       "url": "https://kbsmcrecruit.ninehire.site/job_posting/5xpimMKw"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "field": "산부인과 계약직 방사선사 (산부인과 초음파 검사, 계약기간 1년)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강남구 일원동",
+      "dept": "초음파",
+      "start": "2026-12-04",
+      "deadline": "2026-12-11",
+      "note": "오전 9시 마감 · 12/21 입사 예정",
+      "url": "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10034&cPage=1"
     },
     {
       "org": "충남대학교병원",
