@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 13:46",
+  "updated": "2026-12-06 21:51",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -34,7 +34,8 @@
     "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList",
     "가톨릭대학교 인천성모병원": "https://cmcism.recruiter.co.kr/career/home",
     "영남대학교의료원": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20",
-    "가톨릭대학교 서울성모병원": "https://recruit.cmcnu.or.kr/cmcseoul/index.do"
+    "가톨릭대학교 서울성모병원": "https://recruit.cmcnu.or.kr/cmcseoul/index.do",
+    "서울아산병원": "https://recruit.amc.seoul.kr/recruit/career/list.do"
   },
   "jobs": [
     {
@@ -176,7 +177,7 @@
       "dept": "초음파",
       "start": "2026-12-04",
       "deadline": "2026-12-11",
-      "note": "오전 9시 마감 · 12/21 입사 예정",
+      "note": "산부인과 초음파 검사 · 계약기간 1년 · 오전 9시 마감 · 12/21 입사 예정",
       "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10034&cPage=1"
     },
     {
