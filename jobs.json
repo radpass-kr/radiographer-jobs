@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 21:51",
+  "updated": "2026-12-07 07:52",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -38,85 +38,6 @@
     "서울아산병원": "https://recruit.amc.seoul.kr/recruit/career/list.do"
   },
   "jobs": [
-    {
-      "org": "가톨릭대학교 인천성모병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선직 휴직대체",
-      "type": "계약직",
-      "sub": "휴직대체",
-      "region": "인천",
-      "place": "인천 부평구",
-      "dept": "영상의학과",
-      "start": "2026-11-27",
-      "deadline": "2026-12-06",
-      "note": "휴직대체 기간은 원문 확인",
-      "url": "https://cmcism.recruiter.co.kr/career/home"
-    },
-    {
-      "org": "경상북도김천의료원",
-      "kind": "의료원",
-      "field": "방사선사 (신입)",
-      "type": "정규직",
-      "region": "경북",
-      "place": "경북 김천시",
-      "start": "2026-11-23",
-      "deadline": "2026-12-06",
-      "note": "수습기간 3개월 · 홈페이지 지원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665060"
-    },
-    {
-      "org": "영남대학교의료원",
-      "kind": "대학병원",
-      "field": "방사선사 휴직대체 (기간제계약직 모집 공고)",
-      "type": "기간제",
-      "sub": "휴직대체",
-      "region": "대구",
-      "place": "대구 남구 영남대학교병원",
-      "start": "2026-11-30",
-      "deadline": "2026-12-06",
-      "note": "오후 3시 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인(모집분야별 마감일 상이할 수 있음)",
-      "url": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20"
-    },
-    {
-      "org": "울산대학교병원",
-      "kind": "대학병원",
-      "field": "응급촬영실 방사선사 (교대근무 E·N, 약 12개월)",
-      "type": "임시직",
-      "sub": "휴직 대체",
-      "region": "울산",
-      "place": "울산 동구",
-      "start": "2026-11-30",
-      "deadline": "2026-12-06",
-      "note": "밤 11시 59분 마감 · E 17:00~01:00 / N 01:00~09:00, 토·일 교대 · 일반 X-ray·C-Arm·Portable 등 야간업무 · 휴직기간에 따라 근무기간 변동 · 관련업무 경력자·취업지원대상자·장애인 우대 · 서류발표일(12/3)이 마감보다 앞서 표기되어 일정은 원문 확인 · 입사지원 메뉴에서 확인",
-      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
-      "dept": "영상의학과"
-    },
-    {
-      "org": "원광대학교 산본병원",
-      "kind": "대학병원",
-      "type": "계약직",
-      "sub": "휴직대체",
-      "region": "경기",
-      "place": "경기 군포시",
-      "start": "2026-11-27",
-      "deadline": "2026-12-06",
-      "field": "영상의학실 방사선사 (근무기간 채용시~2027.10.31)",
-      "note": "원광대학교 부속 · 1명 · 휴직자 복귀 시 계약 종료 · 홈페이지 온라인 접수·이메일 · 마감 시각은 원문 확인",
-      "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=271"
-    },
-    {
-      "org": "원광대학교 산본병원",
-      "kind": "대학병원",
-      "type": "계약직",
-      "sub": "휴직대체",
-      "region": "경기",
-      "place": "경기 군포시",
-      "start": "2026-11-27",
-      "deadline": "2026-12-06",
-      "field": "영상의학실 방사선사 (근무기간 채용시~2027.04.30)",
-      "note": "원광대학교 부속 · 1명 · 휴직자 복귀 시 계약 종료 · 홈페이지 온라인 접수·이메일 · 마감 시각은 원문 확인",
-      "url": "https://www.wmcsb.co.kr/bbs/board.php?bo_table=recruit_02_01_01&wr_id=270"
-    },
     {
       "org": "가톨릭대학교 서울성모병원",
       "kind": "대학병원",
