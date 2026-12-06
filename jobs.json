@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 07:50",
+  "updated": "2026-12-06 10:09",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -9,8 +9,8 @@
     "고려대학교 안산병원": "https://kumc.recruiter.co.kr/career/home",
     "중앙대학교광명병원": "https://caumc.recruiter.co.kr/",
     "인제대학교 부산백병원": "https://paik.recruiter.co.kr/",
-    "가톨릭대학교 은평성모병원": "https://recruit.cmcnu.or.kr/cmc/index.do",
-    "가톨릭대학교 의정부성모병원": "https://recruit.cmcnu.or.kr/cmc/index.do",
+    "가톨릭대학교 은평성모병원": "https://recruit.cmcnu.or.kr/cmcep/index.do",
+    "가톨릭대학교 의정부성모병원": "https://recruit.cmcnu.or.kr/cmcujb/index.do",
     "경희의료원": "https://recruit.incruit.com/khmc",
     "단국대학교병원": "https://www.dkuh.co.kr/html_2016/",
     "삼성서울병원": "https://www.samsunghospital.com/home/recruit/main.do",
@@ -33,7 +33,8 @@
     "울산대학교병원": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit/#!%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90",
     "순천향대학교 구미병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList",
     "가톨릭대학교 인천성모병원": "https://cmcism.recruiter.co.kr/career/home",
-    "영남대학교의료원": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20"
+    "영남대학교의료원": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20",
+    "가톨릭대학교 서울성모병원": "https://recruit.cmcnu.or.kr/cmcseoul/index.do"
   },
   "jobs": [
     {
@@ -48,7 +49,7 @@
       "start": "2026-11-27",
       "deadline": "2026-12-06",
       "note": "휴직대체 기간은 원문 확인",
-      "url": "https://freehire.me/jobs/gatolrigdaehaggyoinceonseongmobyeongweon-yeongsangyihagtim-bangsaseonjig-hyujigdaece-mojib-ju-keorieones-x7y3fkgx"
+      "url": "https://cmcism.recruiter.co.kr/career/home"
     },
     {
       "org": "경상북도김천의료원",
@@ -73,7 +74,7 @@
       "start": "2026-11-30",
       "deadline": "2026-12-06",
       "note": "오후 3시 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인(모집분야별 마감일 상이할 수 있음)",
-      "url": "https://freehire.me/jobs/yeongnamdaehaggyoyiryoweon-giganjegyeyagjig-mojib-gonggo-yeongnamdaehaggyoyiryoweon-nk3dyfxo"
+      "url": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do?agp=20"
     },
     {
       "org": "울산대학교병원",
@@ -125,8 +126,8 @@
       "dept": "방사선종양학과",
       "start": "2026-12-01",
       "deadline": "2026-12-07",
-      "note": "오후 2시 마감 · 1년 단위 계약(최대 2년) · 입사 2027-01-01 예정",
-      "url": "https://recruit.cmcnu.or.kr/cmcseoul/application/appView.do?seq_no=16697&cPage=1"
+      "note": "오후 2시 마감 · 1년 단위 계약(최대 2년) · 입사 2027-01-01 예정 · 채용사이트에서 방사선종양학과 방사선직 공고 확인",
+      "url": "https://recruit.cmcnu.or.kr/cmcseoul/index.do"
     },
     {
       "org": "강원특별자치도원주의료원",
@@ -166,19 +167,6 @@
       "url": "https://kbsmcrecruit.ninehire.site/job_posting/5xpimMKw"
     },
     {
-      "org": "강원특별자치도강릉의료원",
-      "kind": "의료원",
-      "field": "보건직 8급 방사선사",
-      "type": "정규직",
-      "region": "강원",
-      "place": "강원 강릉시",
-      "dept": "영상의학과",
-      "start": "2026-12-01",
-      "deadline": "2026-12-11",
-      "note": "3교대 근무 가능자 · 방문·우편 접수 · 의료원 홈페이지 채용공고 참조",
-      "url": "https://freehire.me/jobs/bogeonjig-8geub-bangsaseonsa-caeyong-gonggo-gangweonteugbyeoljacidogangreungyiryoweon-sqb67nto"
-    },
-    {
       "org": "삼성서울병원",
       "kind": "대학병원",
       "field": "산부인과 계약직 방사선사 (산부인과 초음파 검사, 계약기간 1년)",
@@ -189,7 +177,7 @@
       "start": "2026-12-04",
       "deadline": "2026-12-11",
       "note": "오전 9시 마감 · 12/21 입사 예정",
-      "url": "https://samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10034&cPage=1"
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10034&cPage=1"
     },
     {
       "org": "충남대학교병원",
@@ -214,8 +202,8 @@
       "dept": "영상의학과",
       "start": "2026-12-04",
       "deadline": "2026-12-13",
-      "note": "MRI 검사 · 3교대 및 통상근무 · 임용일로부터 1년 계약 후 연장 검토 · 임용 2027-01-01 예정 · 지원은 병원 채용사이트(recruit.cmcnu.or.kr)",
-      "url": "https://freehire.me/jobs/yeongsangyihagtim-bangsaseonjig-mri-unit-gyeyagjig-gonggaecaeyong-hag-gatolrighagweonyijeongbuseongmobyeongweon-qqrdnciu"
+      "note": "MRI 검사 · 3교대 및 통상근무 · 임용일로부터 1년 계약 후 연장 검토 · 임용 2027-01-01 예정 · 채용사이트에서 「영상의학팀 방사선직 MRI Unit(계약직) 공개채용」 공고 확인",
+      "url": "https://recruit.cmcnu.or.kr/cmcujb/index.do"
     },
     {
       "org": "가톨릭대학교 여의도성모병원",
@@ -229,20 +217,6 @@
       "deadline": "2026-12-15",
       "note": "마감 시각 23:50(원문 표기 혼재, 원문 확인) · 임용일 협의",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714728"
-    },
-    {
-      "org": "국립중앙의료원",
-      "kind": "의료원",
-      "field": "계약직 방사선사-대체인력 (영상의학과)",
-      "type": "계약직",
-      "sub": "대체인력",
-      "region": "서울",
-      "place": "서울 중구 을지로",
-      "dept": "영상의학과",
-      "start": "2026-12-04",
-      "deadline": "2026-12-17",
-      "note": "접수 시작일·계약기간은 원문 확인",
-      "url": "https://freehire.me/jobs/gyeyagjig-bangsaseonsa-daeceinryeog-yeongsangyihaggwa-caeyong-gugribjungangyiryoweon-m3gfkgy2"
     },
     {
       "org": "영남대학교영천병원",
