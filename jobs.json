@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 21:51",
+  "updated": "2026-12-08 07:58",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -38,43 +38,6 @@
     "서울아산병원": "https://recruit.amc.seoul.kr/recruit/career/list.do"
   },
   "jobs": [
-    {
-      "org": "가톨릭대학교 서울성모병원",
-      "kind": "대학병원",
-      "field": "방사선종양학팀 방사선직 (계약직 공개채용)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 서초구",
-      "dept": "방사선종양학과",
-      "start": "2026-12-01",
-      "deadline": "2026-12-07",
-      "note": "오후 2시 마감 · 1년 단위 계약(최대 2년) · 입사 2027-01-01 예정 · 채용사이트에서 방사선종양학과 방사선직 공고 확인",
-      "url": "https://recruit.cmcnu.or.kr/cmcseoul/index.do"
-    },
-    {
-      "org": "강원특별자치도원주의료원",
-      "kind": "의료원",
-      "field": "보건직 8급 방사선사 (신규직원 채용공고 제2026-151호)",
-      "type": "정규직",
-      "region": "강원",
-      "place": "강원 원주시",
-      "start": "2026-11-27",
-      "deadline": "2026-12-07",
-      "note": "오후 5시 30분 마감 · 여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 온라인 접수(kwmc.recruiter.co.kr)",
-      "url": "https://www.kwmc.or.kr/comm/recruit.html?gnb=5&snb=2&tnb=&srch_t=&srch_k=&page=1&pgcode=&b_code=recruit&b_name=&pview=&srch_gubun=0&srch_year=2026&boardpage=read&b_num=27053"
-    },
-    {
-      "org": "충청북도청주의료원",
-      "kind": "의료원",
-      "field": "방사선사 (사무원·보건의료정보관리사와 통합 채용공고)",
-      "type": "계약직",
-      "region": "충북",
-      "place": "충북 청주시 서원구",
-      "start": "2026-11-27",
-      "deadline": "2026-12-07",
-      "note": "여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 우편접수",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689689"
-    },
     {
       "org": "강북삼성병원",
       "kind": "대학병원",
