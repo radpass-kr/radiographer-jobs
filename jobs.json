@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 07:52",
+  "updated": "2026-12-07 13:46",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -139,6 +139,20 @@
       "deadline": "2026-12-15",
       "note": "마감 시각 23:50(원문 표기 혼재, 원문 확인) · 임용일 협의",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714728"
+    },
+    {
+      "org": "서울대학교병원",
+      "kind": "대학병원",
+      "field": "산부인과·영상의학과·방사선종양학과 방사선사 (촉탁 보건직, 블라인드 직원채용 대체근로자)",
+      "type": "계약직",
+      "sub": "대체근로자",
+      "region": "서울",
+      "place": "서울 종로구",
+      "dept": "기타",
+      "start": "2026-12-04",
+      "deadline": "2026-12-18",
+      "note": "오전 10시 마감 · 여러 직종 통합 공고 · 방사선사 3명(산부인과 1명 약 5개월·산부인과 초음파 경력 1년 이상, 영상의학과 1명 약 1년, 방사선종양학과 1명 약 6개월) · 산부인과는 경력채용이라 CV 별도 제출 · 장애인 특별우대",
+      "url": "https://www.snuh.org/about/news/recruit/recruView.do?recruit_id=26153"
     },
     {
       "org": "영남대학교영천병원",
