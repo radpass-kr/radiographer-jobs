@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 07:58",
+  "updated": "2026-12-08 11:21",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -120,16 +120,44 @@
     {
       "org": "서울대학교병원",
       "kind": "대학병원",
-      "field": "산부인과·영상의학과·방사선종양학과 방사선사 (촉탁 보건직, 블라인드 직원채용 대체근로자)",
       "type": "계약직",
       "sub": "대체근로자",
       "region": "서울",
       "place": "서울 종로구",
-      "dept": "기타",
       "start": "2026-12-04",
       "deadline": "2026-12-18",
-      "note": "오전 10시 마감 · 여러 직종 통합 공고 · 방사선사 3명(산부인과 1명 약 5개월·산부인과 초음파 경력 1년 이상, 영상의학과 1명 약 1년, 방사선종양학과 1명 약 6개월) · 산부인과는 경력채용이라 CV 별도 제출 · 장애인 특별우대",
-      "url": "https://www.snuh.org/about/news/recruit/recruView.do?recruit_id=26153"
+      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
+      "field": "영상의학과 방사선사 (촉탁 보건직, 대체근로자)",
+      "dept": "영상의학과",
+      "note": "1명 · 계약기간 약 1년 · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
+    },
+    {
+      "org": "서울대학교병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "sub": "대체근로자",
+      "region": "서울",
+      "place": "서울 종로구",
+      "start": "2026-12-04",
+      "deadline": "2026-12-18",
+      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
+      "field": "방사선종양학과 방사선사 (촉탁 보건직, 대체근로자)",
+      "dept": "방사선종양학과",
+      "note": "1명 · 계약기간 약 6개월 · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
+    },
+    {
+      "org": "서울대학교병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "sub": "대체근로자",
+      "region": "서울",
+      "place": "서울 종로구",
+      "start": "2026-12-04",
+      "deadline": "2026-12-18",
+      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
+      "field": "산부인과 초음파 방사선사 (촉탁 보건직, 대체근로자)",
+      "dept": "초음파",
+      "note": "1명 · 계약기간 약 5개월 · 산부인과 초음파 경력 1년 이상(경력채용, CV 이메일 별도 제출) · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
     },
     {
       "org": "영남대학교영천병원",
