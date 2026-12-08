@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 11:21",
+  "updated": "2026-12-08 11:23",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -50,6 +50,19 @@
       "deadline": "2026-12-10",
       "note": "계약기간 2027.11.30까지(최대 2년) · 흉부·골밀도·유방·ABUS·CT·MR·PET-CT 등 · 마감 시각 미기재",
       "url": "https://kbsmcrecruit.ninehire.site/job_posting/5xpimMKw"
+    },
+    {
+      "org": "의정부을지대학교병원",
+      "kind": "대학병원",
+      "field": "방사선사 (일반촬영/CT/MR)",
+      "type": "정규직",
+      "region": "경기",
+      "place": "경기 의정부시",
+      "dept": "영상의학과",
+      "start": "2026-12-04",
+      "deadline": "2026-12-10",
+      "note": "오후 4시 마감 · 대학(종합)병원 영상의학과 일반촬영/CT/MR 경력 2년 이상(필수) · 온라인 접수만(eams.eulji.net) · 서류 발표 12/11, 면접 12/17",
+      "url": "https://www.uemc.ac.kr/info/info_pg06_05.jsp?board_code=BOARD_4&board_sequence=25513"
     },
     {
       "org": "삼성서울병원",
