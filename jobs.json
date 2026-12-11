@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 21:52",
+  "updated": "2026-12-12 07:53",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -46,32 +46,6 @@
   },
   "jobs": [
     {
-      "org": "삼성서울병원",
-      "kind": "대학병원",
-      "field": "산부인과 계약직 방사선사 (산부인과 초음파 검사, 계약기간 1년)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 강남구 일원동",
-      "dept": "초음파",
-      "start": "2026-12-04",
-      "deadline": "2026-12-11",
-      "note": "산부인과 초음파 검사 · 계약기간 1년 · 오전 9시 마감 · 12/21 입사 예정",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10034&cPage=1"
-    },
-    {
-      "org": "충남대학교병원",
-      "kind": "대학병원",
-      "field": "방사선종양학과 방사선사 (2026년 12월 계약직 직원 채용)",
-      "type": "계약직",
-      "region": "대전",
-      "place": "대전 중구",
-      "start": "2026-11-27",
-      "deadline": "2026-12-11",
-      "note": "오후 5시 마감 · 여러 직종 통합 공고(13명) · 방사선사 2명 · 계약기간 임용일로부터 1년 · 블라인드 채용(서류·필기·면접) · 홈페이지 온라인 접수",
-      "url": "https://cnuhinsa.recruiter.co.kr/career/jobs/135821",
-      "dept": "방사선종양학과"
-    },
-    {
       "org": "가톨릭대학교 의정부성모병원",
       "kind": "대학병원",
       "field": "영상의학팀 방사선직 MRI Unit (계약직 공개채용)",
@@ -83,6 +57,19 @@
       "deadline": "2026-12-13",
       "note": "MRI 검사 · 3교대 및 통상근무 · 임용일로부터 1년 계약 후 연장 검토 · 임용 2027-01-01 예정 · 채용사이트에서 「영상의학팀 방사선직 MRI Unit(계약직) 공개채용」 공고 확인",
       "url": "https://recruit.cmcnu.or.kr/cmcujb/index.do"
+    },
+    {
+      "org": "가톨릭중앙의료원",
+      "kind": "대학병원",
+      "field": "방사선종양학팀 방사선직 (계약직 공개채용)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "가톨릭중앙의료원 산하 병원(원문 확인)",
+      "dept": "방사선종양학과",
+      "start": "2026-12-08",
+      "deadline": "2026-12-13",
+      "note": "가톨릭중앙의료원 명의 공고로 근무 병원·마감 시각은 원문 확인 · 인크루트 공고 기준",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080003492"
     },
     {
       "org": "분당서울대학교병원",
