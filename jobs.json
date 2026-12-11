@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 07:52",
+  "updated": "2026-12-11 13:54",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -95,6 +95,19 @@
       "deadline": "2026-12-14",
       "note": "1명 · 4개월 인턴 후 직무평가로 정규직 임용 · 공인영어성적 필수(TOEIC 750 등) · 기졸업자·2027년 2월 졸업예정자 · 블라인드 채용 · 임용 예정 2027-02-01",
       "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274549"
+    },
+    {
+      "org": "제주대학교병원",
+      "kind": "대학병원",
+      "field": "방사선사 (휴직대체 계약직)",
+      "type": "계약직",
+      "sub": "휴직대체",
+      "region": "제주",
+      "place": "제주 제주시",
+      "start": "2026-12-08",
+      "deadline": "2026-12-14",
+      "note": "낮 12시 마감 · 경력무관 · 서류→면접→최종심사 · 병원 홈페이지 접수 · 계약기간·인원은 원문 확인",
+      "url": "https://job.incruit.com/entry/jobpost.asp?job=2612080003340"
     },
     {
       "org": "가톨릭대학교 여의도성모병원",
