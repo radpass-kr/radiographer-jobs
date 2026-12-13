@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 21:49",
+  "updated": "2026-12-14 07:53",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -45,32 +45,6 @@
     "경북대학교병원": "https://www.knuh.kr/content/04information/02_01.asp"
   },
   "jobs": [
-    {
-      "org": "가톨릭대학교 의정부성모병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선직 MRI Unit (계약직 공개채용)",
-      "type": "계약직",
-      "region": "경기",
-      "place": "경기 의정부시",
-      "dept": "영상의학과",
-      "start": "2026-12-04",
-      "deadline": "2026-12-13",
-      "note": "MRI 검사 · 3교대 및 통상근무 · 임용일로부터 1년 계약 후 연장 검토 · 임용 2027-01-01 예정 · 채용사이트에서 「영상의학팀 방사선직 MRI Unit(계약직) 공개채용」 공고 확인",
-      "url": "https://recruit.cmcnu.or.kr/cmcujb/index.do"
-    },
-    {
-      "org": "가톨릭중앙의료원",
-      "kind": "대학병원",
-      "field": "방사선종양학팀 방사선직 (계약직 공개채용)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "가톨릭중앙의료원 산하 병원(원문 확인)",
-      "dept": "방사선종양학과",
-      "start": "2026-12-08",
-      "deadline": "2026-12-13",
-      "note": "가톨릭중앙의료원 명의 공고로 근무 병원·마감 시각은 원문 확인 · 인크루트 공고 기준",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080003492"
-    },
     {
       "org": "분당서울대학교병원",
       "kind": "대학병원",
