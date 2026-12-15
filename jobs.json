@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 21:52",
+  "updated": "2026-12-16 07:55",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -45,19 +45,6 @@
     "경북대학교병원": "https://www.knuh.kr/content/04information/02_01.asp"
   },
   "jobs": [
-    {
-      "org": "가톨릭대학교 여의도성모병원",
-      "kind": "대학병원",
-      "field": "산부인과 초음파실(영상의학팀) 방사선직 (계약직 12개월)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "dept": "초음파",
-      "start": "2026-12-01",
-      "deadline": "2026-12-15",
-      "note": "마감 시각 23:50(원문 표기 혼재, 원문 확인) · 임용일 협의",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714728"
-    },
     {
       "org": "을지대학교 의정부을지대학교병원",
       "kind": "대학병원",
