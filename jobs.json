@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 07:55",
+  "updated": "2026-12-16 13:53",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -112,6 +112,19 @@
       "deadline": "2026-12-22",
       "note": "오전 9시 마감 · 계약기간 1년('27.1.18 입사 예정) · 2027년 졸업예정자 지원 불가 · MRI·건강검진 경력 우대",
       "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10035&cPage=1"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "field": "심장혈관조영실 방사선사 (경력직)",
+      "type": "정규직",
+      "region": "서울",
+      "place": "서울 강남구",
+      "dept": "혈관조영",
+      "start": "2026-12-16",
+      "deadline": "2026-12-23",
+      "note": "오전 9시 마감 · 경력 2년 이상 · 심장혈관조영실·Hybrid OR 경력, TAVI·EVAR 등 시술 경험 우대",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10036&cPage=1"
     },
     {
       "org": "영남대학교영천병원",
