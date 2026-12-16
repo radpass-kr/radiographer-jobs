@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 14:22",
+  "updated": "2026-12-16 14:23",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -59,6 +59,19 @@
       "deadline": "2026-12-16",
       "note": "오후 4시 마감 · 1년 단위 계약(최대 2년) · 대학(종합)병원 일반촬영/CT/MR 경력자 우대 · 온라인 접수",
       "url": "https://uemc.ac.kr/info/info_pg06_05.jsp?board_code=BOARD_4&board_sequence=25577"
+    },
+    {
+      "org": "충북대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학과 방사선사 (12월 기간제근무자 모집)",
+      "type": "기간제",
+      "region": "충북",
+      "place": "충북 청주시",
+      "dept": "영상의학과",
+      "start": "2026-12-02",
+      "deadline": "2026-12-16",
+      "note": "여러 직종 통합 공고 · 방사선사 인원은 원문 확인 · 오늘 마감(마감 시각 원문 확인)",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000121"
     },
     {
       "org": "경희의료원",
