@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 13:53",
+  "updated": "2026-12-16 14:22",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -42,7 +42,9 @@
     "광주보훈병원": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttList.do?mi=32890&bbsId=1158",
     "칠곡경북대학교병원": "https://www.knuch.kr/content/04info/11_01.asp",
     "경상국립대학교병원": "https://gnuh.recruiter.co.kr/career/home",
-    "경북대학교병원": "https://www.knuh.kr/content/04information/02_01.asp"
+    "경북대학교병원": "https://www.knuh.kr/content/04information/02_01.asp",
+    "국립중앙의료원": "https://nmc.recruiter.co.kr/",
+    "서울의료원": "https://smc.recruiter.co.kr/career/home"
   },
   "jobs": [
     {
@@ -57,6 +59,34 @@
       "deadline": "2026-12-16",
       "note": "오후 4시 마감 · 1년 단위 계약(최대 2년) · 대학(종합)병원 일반촬영/CT/MR 경력자 우대 · 온라인 접수",
       "url": "https://uemc.ac.kr/info/info_pg06_05.jsp?board_code=BOARD_4&board_sequence=25577"
+    },
+    {
+      "org": "경희의료원",
+      "kind": "대학병원",
+      "field": "건강증진센터 오전근무 방사선사 (계약직 신입)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 동대문구",
+      "dept": "건강검진",
+      "start": "2026-12-11",
+      "deadline": "2026-12-17",
+      "note": "근무기간 협의 · 오전근무 · 조기 마감될 수 있음",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110000715"
+    },
+    {
+      "org": "국립중앙의료원",
+      "kind": "의료원",
+      "field": "영상의학과 방사선사 (계약직 대체인력)",
+      "type": "계약직",
+      "sub": "대체인력",
+      "region": "서울",
+      "place": "서울 중구",
+      "dept": "영상의학과",
+      "start": "2026-12-03",
+      "deadline": "2026-12-17",
+      "note": "채용공고 제2026-470호 · 마감 시각·계약기간은 원문 확인 · 신입/경력 무관",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000088",
+      "site": "https://nmc.recruiter.co.kr/"
     },
     {
       "org": "서울대학교병원",
@@ -101,6 +131,34 @@
       "note": "1명 · 계약기간 약 5개월 · 산부인과 초음파 경력 1년 이상(경력채용, CV 이메일 별도 제출) · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
     },
     {
+      "org": "서울아산병원",
+      "kind": "대학병원",
+      "field": "영상의학팀(MR) 방사선사",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 송파구",
+      "dept": "영상의학과",
+      "start": "2026-12-14",
+      "deadline": "2026-12-21",
+      "note": "약 12개월 근무 가능자 · 고용형태·마감 시각은 원문 확인 · 해당 분야 경력 우대",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004704",
+      "site": "https://recruit.amc.seoul.kr/recruit/career/list.do"
+    },
+    {
+      "org": "서울아산병원",
+      "kind": "대학병원",
+      "field": "영상의학팀(일반촬영) 방사선사",
+      "type": "고용형태 원문 확인",
+      "region": "서울",
+      "place": "서울 송파구",
+      "dept": "영상의학과",
+      "start": "2026-12-14",
+      "deadline": "2026-12-21",
+      "note": "고용형태·마감 시각은 원문 확인 · 타 부서 공고와 중복 지원 불가 · 해당 분야 경력 우대",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004703",
+      "site": "https://recruit.amc.seoul.kr/recruit/career/list.do"
+    },
+    {
       "org": "삼성서울병원",
       "kind": "대학병원",
       "field": "영상의학검사실 방사선사 (전문계약직 1년)",
@@ -125,6 +183,20 @@
       "deadline": "2026-12-23",
       "note": "오전 9시 마감 · 경력 2년 이상 · 심장혈관조영실·Hybrid OR 경력, TAVI·EVAR 등 시술 경험 우대",
       "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10036&cPage=1"
+    },
+    {
+      "org": "서울아산병원",
+      "kind": "대학병원",
+      "field": "산부인과 외래 초음파 방사선사",
+      "type": "고용형태 원문 확인",
+      "region": "서울",
+      "place": "서울 송파구",
+      "dept": "초음파",
+      "start": "2026-12-14",
+      "deadline": "2026-12-27",
+      "note": "고용형태·자격요건·마감 시각은 원문 확인",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080004202",
+      "site": "https://recruit.amc.seoul.kr/recruit/career/list.do"
     },
     {
       "org": "영남대학교영천병원",
