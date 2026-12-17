@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 15:08",
+  "updated": "2026-12-17 21:49",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -235,6 +235,19 @@
       "deadline": "2026-12-22",
       "note": "오전 9시 마감 · 계약기간 1년('27.1.18 입사 예정) · 2027년 졸업예정자 지원 불가 · MRI·건강검진 경력 우대",
       "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10035&cPage=1"
+    },
+    {
+      "org": "건국대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (계약직)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 광진구",
+      "dept": "영상의학과",
+      "start": "2026-12-17",
+      "deadline": "2026-12-23",
+      "note": "계약기간 2년(1년 후 평가 뒤 1년 연장) · 주말·나이트 근무 포함 · PC에서만 지원 가능",
+      "url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1521&anc_type=A&anc_field=12"
     },
     {
       "org": "고신대학교복음병원",
