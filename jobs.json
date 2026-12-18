@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 13:50",
+  "updated": "2026-12-18 14:19",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -222,6 +222,20 @@
       "site": "https://paik.recruiter.co.kr/"
     },
     {
+      "org": "고려대학교 안암병원",
+      "kind": "대학병원",
+      "field": "영상의학과(일반촬영) 계약직 방사선사",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 성북구",
+      "dept": "영상의학과",
+      "start": "2026-12-18",
+      "deadline": "2026-12-24",
+      "note": "오후 3시 마감 · 공고 26-251 · 근무기간 입사일~2027.8.14 · 주간 및 야간 근무 가능자 · 종합병원 이상 1년 이상 경력 우대",
+      "url": "https://kumc.recruiter.co.kr/career/jobs/137818",
+      "site": "https://kumc.recruiter.co.kr/career/home"
+    },
+    {
       "org": "세브란스병원",
       "kind": "대학병원",
       "field": "영상의학2팀 방사선사 (계약직, 육아휴직 대체)",
@@ -279,6 +293,34 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080004202",
       "site": "https://recruit.amc.seoul.kr/recruit/career/view.do?seq=5596&scheduleno=20260476",
       "sub": "신입"
+    },
+    {
+      "org": "경상북도김천의료원",
+      "kind": "의료원",
+      "field": "정규직 방사선사 (임금피크제 대체인력)",
+      "type": "정규직",
+      "region": "경북",
+      "place": "경북 김천시",
+      "start": "2026-12-17",
+      "deadline": "2026-12-27",
+      "note": "방사선사 면허증 소지자 · 모든 부문 중복 지원 불가",
+      "url": "https://gcmc.recruiter.co.kr/career/jobs/137770",
+      "site": "https://gcmc.recruiter.co.kr/career/home"
+    },
+    {
+      "org": "경상북도김천의료원",
+      "kind": "의료원",
+      "field": "영상의학과 보조원 (초단시간 근로자, 방사선사·간호사 면허 요건)",
+      "type": "계약직",
+      "sub": "단기 아르바이트",
+      "region": "경북",
+      "place": "경북 김천시",
+      "dept": "영상의학과",
+      "start": "2026-12-17",
+      "deadline": "2026-12-27",
+      "note": "1명 · 방사선사·간호사 중 1개 이상 면허 소지자 · 직종은 영상의학과 보조원 · 모든 부문 중복 지원 불가",
+      "url": "https://gcmc.recruiter.co.kr/career/jobs/137781",
+      "site": "https://gcmc.recruiter.co.kr/career/home"
     },
     {
       "org": "인제대학교 상계백병원",
