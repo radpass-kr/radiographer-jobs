@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 21:49",
+  "updated": "2026-12-19 07:52",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -51,63 +51,6 @@
     "고려대학교 구로병원": "https://kumc.recruiter.co.kr/career/home"
   },
   "jobs": [
-    {
-      "org": "가톨릭대학교 성빈센트병원",
-      "kind": "대학병원",
-      "field": "기능검사팀 방사선사 (산부인과 초음파)",
-      "type": "계약직",
-      "sub": "정규직 전환형",
-      "region": "경기",
-      "place": "경기 수원시",
-      "dept": "초음파",
-      "start": "2026-12-04",
-      "deadline": "2026-12-18",
-      "note": "「[성빈센트] 기능검사팀 방사선사 모집」 · 정규직 TO, 약 12개월 계약직 근무 후 평가로 정규직 임용 결정 · 산부인과 초음파 검사 · 산부인과 초음파 경력 우대",
-      "url": "https://recruit.cmcnu.or.kr/cmcvincent/index.do",
-      "site": "https://recruit.cmcnu.or.kr/cmcvincent/index.do"
-    },
-    {
-      "org": "서울대학교병원",
-      "kind": "대학병원",
-      "type": "계약직",
-      "sub": "대체근로자",
-      "region": "서울",
-      "place": "서울 종로구",
-      "start": "2026-12-04",
-      "deadline": "2026-12-18",
-      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
-      "field": "영상의학과 방사선사 (촉탁 보건직, 대체근로자)",
-      "dept": "영상의학과",
-      "note": "1명 · 계약기간 약 1년 · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
-    },
-    {
-      "org": "서울대학교병원",
-      "kind": "대학병원",
-      "type": "계약직",
-      "sub": "대체근로자",
-      "region": "서울",
-      "place": "서울 종로구",
-      "start": "2026-12-04",
-      "deadline": "2026-12-18",
-      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
-      "field": "방사선종양학과 방사선사 (촉탁 보건직, 대체근로자)",
-      "dept": "방사선종양학과",
-      "note": "1명 · 계약기간 약 6개월 · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
-    },
-    {
-      "org": "서울대학교병원",
-      "kind": "대학병원",
-      "type": "계약직",
-      "sub": "대체근로자",
-      "region": "서울",
-      "place": "서울 종로구",
-      "start": "2026-12-04",
-      "deadline": "2026-12-18",
-      "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153",
-      "field": "산부인과 초음파 방사선사 (촉탁 보건직, 대체근로자)",
-      "dept": "초음파",
-      "note": "1명 · 계약기간 약 5개월 · 산부인과 초음파 경력 1년 이상(경력채용, CV 이메일 별도 제출) · 오전 10시 마감 · 「서울대학교병원 블라인드 직원채용 (대체근로자) 공고」 여러 직종 통합 공고 · 장애인 특별우대"
-    },
     {
       "org": "고려대학교 안암병원",
       "kind": "대학병원",
