@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 21:50",
+  "updated": "2026-12-21 07:51",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -53,20 +53,6 @@
     "성균관대학교 삼성창원병원": "https://smc.skku.edu/recruit/main/main.do?mId=1"
   },
   "jobs": [
-    {
-      "org": "고려대학교 안암병원",
-      "kind": "대학병원",
-      "field": "영상의학과(MRI) 계약직 방사선사",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 성북구",
-      "dept": "영상의학과",
-      "start": "2026-12-14",
-      "deadline": "2026-12-20",
-      "note": "오후 3시 마감 · 공고 26-243 · 근무기간 1년 · MRI 가능자·야간근무 가능자 · 종합병원 이상 1년 이상 경력 우대",
-      "url": "https://kumc.recruiter.co.kr/career/jobs/137368",
-      "site": "https://kumc.recruiter.co.kr/career/home"
-    },
     {
       "org": "서울아산병원",
       "kind": "대학병원",
