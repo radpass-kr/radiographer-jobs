@@ -158,6 +158,7 @@
       <option value="">전체 고용형태</option>
       <option value="정규직">정규직</option>
       <option value="계약직">계약직·기간제·임시직</option>
+      <option value="전환">정규직 전환형</option>
       <option value="대체">휴직·육아휴직 대체</option>
     </select>
     <select id="sort" aria-label="정렬">
@@ -228,7 +229,7 @@
    공고를 고칠 때는 jobs.json만 고치면 됩니다. (updated 날짜도 같이)
    kind: "대학병원", "의료원" 또는 "보훈병원"
    type: "정규직" / "계약직" / "기간제" / "임시직" / "파트타임" 등
-   sub:  "대체"가 들어가면 휴직·육아휴직 대체로 분류
+   sub:  "대체"가 들어가면 휴직·육아휴직 대체로 분류, "전환"이 들어가면 정규직 전환형으로 분류
    dept: (선택) "영상의학과"/"초음파"/"혈관조영"/"핵의학과"/"방사선종양학과"/"건강검진"/"기타" — 없으면 채용 분야 글자로 자동 분류
    start, deadline: "YYYY-MM-DD"  (updated는 "YYYY-MM-DD HH:MM" 형식, 시간 생략 가능)
    url:  공고 글 주소 ("공고 보기" 버튼)
@@ -253,6 +254,7 @@ function dleft(j){ return Math.round((dayNum(j.deadline) - kstToday())/DAY); }
 function fmt(s){ const d=new Date(dayNum(s.slice(0,10))); return `${d.getUTCMonth()+1}.${d.getUTCDate()}(${"일월화수목금토"[d.getUTCDay()]})`; }
 function typeGroup(j){
   if ((j.sub||"").includes("대체")) return "대체";
+  if ((j.sub||"").includes("전환")) return "전환";
   return j.type === "정규직" ? "정규직" : "계약직";
 }
 function fmtFull(s){
