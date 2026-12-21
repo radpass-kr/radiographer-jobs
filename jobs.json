@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 14:00",
+  "updated": "2026-12-21 14:30",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -50,7 +50,8 @@
     "인제대학교 상계백병원": "https://paik.recruiter.co.kr/",
     "고려대학교 구로병원": "https://kumc.recruiter.co.kr/career/home",
     "한림대학교강남성심병원": "https://recruit.hallym.or.kr/index.jsp",
-    "성균관대학교 삼성창원병원": "https://smc.skku.edu/recruit/main/main.do?mId=1"
+    "성균관대학교 삼성창원병원": "https://smc.skku.edu/recruit/main/main.do?mId=1",
+    "강동경희대학교병원": "https://recruit.incruit.com/khnmc"
   },
   "jobs": [
     {
@@ -252,6 +253,20 @@
       "note": "1명 · 계약직 6개월 근무 후 평가를 통해 정규직 전환 기회 부여 · 방사선사 면허 필수 · 대학(종합)병원 경력자·방사성동위원소취급자 일반면허 소지자 우대",
       "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275597",
       "site": "https://yuhs.recruiter.co.kr/"
+    },
+    {
+      "org": "강동경희대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학과 의료기술직 방사선사 (계약직)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강동구",
+      "dept": "영상의학과",
+      "start": "2026-12-21",
+      "deadline": "2026-12-27",
+      "note": "147회차 · 1년 단위 계약(최대 2년) · 휴일·야간 당직근무 가능자 · 종합병원 근무 경험자 우대 · 연 4,160만~4,260만원(수당 별도) · 지원 현황에 따라 일정 변경 가능",
+      "url": "https://recruit.incruit.com/khnmc/job/2612210008",
+      "site": "https://recruit.incruit.com/khnmc"
     },
     {
       "org": "인제대학교 상계백병원",
