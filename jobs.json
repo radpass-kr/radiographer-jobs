@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 14:30",
+  "updated": "2026-12-21 15:12",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -51,7 +51,9 @@
     "고려대학교 구로병원": "https://kumc.recruiter.co.kr/career/home",
     "한림대학교강남성심병원": "https://recruit.hallym.or.kr/index.jsp",
     "성균관대학교 삼성창원병원": "https://smc.skku.edu/recruit/main/main.do?mId=1",
-    "강동경희대학교병원": "https://recruit.incruit.com/khnmc"
+    "강동경희대학교병원": "https://recruit.incruit.com/khnmc",
+    "가톨릭대학교 대전성모병원": "https://recruit.cmcnu.or.kr/cmcdj/index.do",
+    "가톨릭대학교 여의도성모병원": "https://recruit.cmcnu.or.kr/cmcsungmo/index.do"
   },
   "jobs": [
     {
