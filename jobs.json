@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 13:50",
+  "updated": "2026-12-21 14:00",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -297,6 +297,20 @@
       "note": "오후 5시 마감 · 1명 · 입사 2027.2.1 예정~2027.11.30",
       "url": "https://paik.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275475",
       "site": "https://paik.recruiter.co.kr/"
+    },
+    {
+      "org": "가톨릭관동대학교 국제성모병원",
+      "kind": "대학병원",
+      "field": "기능검사팀 유방갑상선초음파실 방사선사 (계약직)",
+      "type": "계약직",
+      "region": "인천",
+      "place": "인천 서해구",
+      "dept": "초음파",
+      "start": "2026-12-21",
+      "deadline": "2027-01-04",
+      "note": "유방갑상선초음파실 오픈 충원 · 상근(08:00-17:00) · 신입/경력 · 방사선사 면허 필수 · 유방·갑상선 초음파검사 경력자 우대",
+      "url": "https://ish-recruiter.recruiter.co.kr/career/jobs/137998",
+      "site": "https://ish-recruiter.recruiter.co.kr/"
     },
     {
       "org": "영남대학교영천병원",
