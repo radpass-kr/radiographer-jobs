@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 13:50",
+  "updated": "2026-12-23 14:01",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -288,6 +288,20 @@
       "site": "https://paik.recruiter.co.kr/"
     },
     {
+      "org": "가톨릭대학교 은평성모병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선직 (계약직)",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 은평구",
+      "dept": "영상의학과",
+      "start": "2026-12-23",
+      "deadline": "2026-12-30",
+      "note": "오전 10시 마감 · 「[은평성모]영상의학팀 방사선직(계약직)모집」 · 1년 계약(재계약 추후 검토) · 임용 2027.2.1 예정 · 전문학사 이상·방사선사 면허 필수 · 일반촬영 경력·종합병원 1년 이상 경력 우대 · 전문대졸 초봉 연 4,300만원 이상",
+      "url": "https://recruit.cmcnu.or.kr/cmcep/index.do",
+      "site": "https://recruit.cmcnu.or.kr/cmcep/index.do"
+    },
+    {
       "org": "서울아산병원",
       "kind": "대학병원",
       "field": "영상의학팀 방사선사 (건강증진센터, 기간직)",
@@ -314,6 +328,21 @@
       "note": "여러 직종 통합 공고(26년 12월 직원(계약보건직_신입)) · 방사선사 1명 · 방사선사 면허·업무경험 6개월 이상 필수 · 계약기간 약 8개월 · 시차출퇴근·주말근무 가능자 · 직무적성검사 포함",
       "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275748",
       "site": "https://snubh.recruiter.co.kr/app/jobnotice/list"
+    },
+    {
+      "org": "세브란스병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (계약직, 탄력적근로시간제)",
+      "type": "계약직",
+      "sub": "탄력적근로시간제",
+      "region": "서울",
+      "place": "서울 서대문구",
+      "dept": "영상의학과",
+      "start": "2026-12-22",
+      "deadline": "2026-12-31",
+      "note": "1명 · 대학 관련학과 졸업·방사선사 면허 필수 · 주말 탄력적근로 가능자 · (상급)종합병원 영상의학과 경력 우대 · 합격 후 즉시 근무 가능자",
+      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276000",
+      "site": "https://yuhs.recruiter.co.kr/"
     },
     {
       "org": "경상북도안동의료원",
