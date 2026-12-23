@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 21:50",
+  "updated": "2026-12-24 07:58",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -70,62 +70,6 @@
     "강릉아산병원": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
   },
   "jobs": [
-    {
-      "org": "건국대학교병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선사 (계약직)",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 광진구",
-      "dept": "영상의학과",
-      "start": "2026-12-17",
-      "deadline": "2026-12-23",
-      "note": "계약기간 2년(1년 후 평가 뒤 1년 연장) · 주말·나이트 근무 포함 · PC에서만 지원 가능",
-      "url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1521&anc_type=A&anc_field=12"
-    },
-    {
-      "org": "고신대학교복음병원",
-      "kind": "대학병원",
-      "field": "심장혈관촬영실 방사선사 (임시직, 육아휴직대체)",
-      "type": "임시직",
-      "sub": "휴직대체",
-      "region": "부산",
-      "place": "부산 서구",
-      "dept": "혈관조영",
-      "start": "2026-12-16",
-      "deadline": "2026-12-23",
-      "note": "오전 11시 마감 · 심장혈관촬영실 시술 보조·장비점검 · 주5일 상근 · 응급시술 대기 시 30분 내 도착 가능자 · 기독교인·심장혈관촬영실 경력 우대 · 온라인 AI역량검사 포함",
-      "url": "https://kosinmed.recruiter.co.kr/career/jobs/137552",
-      "site": "https://kosinmed.recruiter.co.kr/career/job"
-    },
-    {
-      "org": "삼성서울병원",
-      "kind": "대학병원",
-      "field": "심장혈관조영실 방사선사 (경력직)",
-      "type": "정규직",
-      "region": "서울",
-      "place": "서울 강남구",
-      "dept": "혈관조영",
-      "start": "2026-12-16",
-      "deadline": "2026-12-23",
-      "note": "오전 9시 마감 · 경력 2년 이상 · 심장혈관조영실·Hybrid OR 경력, TAVI·EVAR 등 시술 경험 우대",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10036&cPage=1"
-    },
-    {
-      "org": "인제대학교 부산백병원",
-      "kind": "대학병원",
-      "field": "영상의학과 정규직 방사선사 (신입)",
-      "type": "정규직",
-      "sub": "신입",
-      "region": "부산",
-      "place": "부산 부산진구",
-      "dept": "영상의학과",
-      "start": "2026-12-10",
-      "deadline": "2026-12-23",
-      "note": "오후 3시 마감 · 1명 · 온라인 역량검사 응시 필수 · 발령 2027년 2월 예정 · 기졸업자 경력 미인정 · 백병원 간 중복지원 불가",
-      "url": "https://paik.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275014",
-      "site": "https://paik.recruiter.co.kr/"
-    },
     {
       "org": "고려대학교 안암병원",
       "kind": "대학병원",
@@ -429,6 +373,34 @@
       "note": "오전 10시 마감 · 「[은평성모]영상의학팀 방사선직(계약직)모집」 · 1년 계약(재계약 추후 검토) · 임용 2027.2.1 예정 · 전문학사 이상·방사선사 면허 필수 · 일반촬영 경력·종합병원 1년 이상 경력 우대 · 전문대졸 초봉 연 4,300만원 이상",
       "url": "https://recruit.cmcnu.or.kr/cmcep/index.do",
       "site": "https://recruit.cmcnu.or.kr/cmcep/index.do"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강남구",
+      "start": "2026-12-23",
+      "deadline": "2026-12-30",
+      "site": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+      "field": "선량설계파트 계약직 방사선사",
+      "dept": "방사선종양학과",
+      "note": "오전 9시 마감 · 전문계약직 · 계약기간 1년(2027.1.11 입사 예정) · 치료계획 설계·선량 검증 업무",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10038&cPage=1"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강남구",
+      "start": "2026-12-23",
+      "deadline": "2026-12-30",
+      "site": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+      "field": "심장전기생리학검사파트 계약직 방사선사",
+      "dept": "기타",
+      "note": "오전 9시 마감 · 전문계약직 · 계약기간 1년(2027.1.11 입사 예정) · 부정맥 검사·시술 지원, 당직 · 2027년 졸업예정자 지원 불가",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1"
     },
     {
       "org": "서울아산병원",
