@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 14:01",
+  "updated": "2026-12-23 14:08",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -53,7 +53,8 @@
     "성균관대학교 삼성창원병원": "https://smc.skku.edu/recruit/main/main.do?mId=1",
     "강동경희대학교병원": "https://recruit.incruit.com/khnmc",
     "가톨릭대학교 대전성모병원": "https://recruit.cmcnu.or.kr/cmcdj/index.do",
-    "가톨릭대학교 여의도성모병원": "https://recruit.cmcnu.or.kr/cmcsungmo/index.do"
+    "가톨릭대학교 여의도성모병원": "https://recruit.cmcnu.or.kr/cmcsungmo/index.do",
+    "전남대학교병원": "https://cnuh.recruiter.co.kr/"
   },
   "jobs": [
     {
@@ -286,6 +287,36 @@
       "note": "오후 5시 마감 · 1명 · 입사 2027.2.1 예정~2027.11.30",
       "url": "https://paik.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275475",
       "site": "https://paik.recruiter.co.kr/"
+    },
+    {
+      "org": "화순전남대학교병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "sub": "대체인력",
+      "region": "전남",
+      "place": "전남 화순군",
+      "start": "2026-12-22",
+      "deadline": "2026-12-29",
+      "url": "https://cnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275726",
+      "site": "https://cnuh.recruiter.co.kr/",
+      "field": "영상의학과 보건직(영상의학검사) 방사선사 (대체근로자)",
+      "dept": "영상의학과",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2026년 12월 화순전남대학교병원 직원(대체근로자) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 계약기간 계약일~2028.1.3 · 전형 상세는 첨부 공고문 확인"
+    },
+    {
+      "org": "화순전남대학교병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "sub": "대체인력",
+      "region": "전남",
+      "place": "전남 화순군",
+      "start": "2026-12-22",
+      "deadline": "2026-12-29",
+      "url": "https://cnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275726",
+      "site": "https://cnuh.recruiter.co.kr/",
+      "field": "방사선종양학과 보건직(방사선치료) 방사선사 (대체근로자)",
+      "dept": "방사선종양학과",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2026년 12월 화순전남대학교병원 직원(대체근로자) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 계약기간 2027.2.12~2028.1.11 · 전형 상세는 첨부 공고문 확인"
     },
     {
       "org": "가톨릭대학교 은평성모병원",
