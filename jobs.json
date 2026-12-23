@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 14:29",
+  "updated": "2026-12-23 14:47",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -56,7 +56,18 @@
     "가톨릭대학교 여의도성모병원": "https://recruit.cmcnu.or.kr/cmcsungmo/index.do",
     "전남대학교병원": "https://cnuh.recruiter.co.kr/",
     "동국대학교일산병원": "https://www.dumc.or.kr/is/board/commBoardRecruitList.do?page=1",
-    "원주세브란스기독병원": "https://ywmc.recruiter.co.kr/"
+    "원주세브란스기독병원": "https://ywmc.recruiter.co.kr/",
+    "인하대학교병원": "https://inhauh.recruiter.co.kr/",
+    "아주대학교병원": "https://ajoumc.recruiter.co.kr/",
+    "충북대학교병원": "https://cbnuh.recruiter.co.kr/",
+    "전북대학교병원": "https://jbuh.recruiter.co.kr/",
+    "조선대학교병원": "https://csuh.recruiter.co.kr/",
+    "양산부산대학교병원": "https://pnuyh.recruiter.co.kr/",
+    "건양대학교병원": "https://www.kyuh.ac.kr/prog/recruitNotice/list.do?lyMcd=sub01_01&lyScd=recruit",
+    "원광대학교병원": "https://eirb.wkuh.org/recruit/jobs/recruit_notice.do?recruit_type=list&sh_rc_type=validity",
+    "대구가톨릭대학교병원": "https://www.dcmc.co.kr/content/07community/01_05.asp",
+    "동아대학교병원": "https://www.damc.or.kr/05/03_2017.php",
+    "강릉아산병원": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
   },
   "jobs": [
     {
@@ -244,6 +255,62 @@
       "note": "1명 · 계약직 6개월 근무 후 평가를 통해 정규직 전환 기회 부여 · 방사선사 면허 필수 · 대학(종합)병원 경력자·방사성동위원소취급자 일반면허 소지자 우대",
       "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275597",
       "site": "https://yuhs.recruiter.co.kr/"
+    },
+    {
+      "org": "한림대학교강남성심병원",
+      "kind": "대학병원",
+      "field": "영상의학과 심뇌혈관조영실 방사선사 (정규직)",
+      "type": "정규직",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "dept": "혈관조영",
+      "start": "2026-12-18",
+      "deadline": "2026-12-27",
+      "note": "마감 시각 원문 확인 · 방사선사 면허·종합병원급 이상 1년 이상 경력 필수 · 심뇌혈관조영실 경험자 우대 · 주간 40시간",
+      "url": "https://recruit.hallym.or.kr/hrt_p20_detail.jsp?locate=3&adoptcnt=321&inggbn=ing&adoptyy=2026&innlist=1",
+      "site": "https://recruit.hallym.or.kr/index.jsp"
+    },
+    {
+      "org": "가천대길병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (계약직)",
+      "type": "계약직",
+      "region": "인천",
+      "place": "인천 남동구",
+      "dept": "영상의학과",
+      "start": "2026-12-21",
+      "deadline": "2026-12-28",
+      "note": "오후 5시 마감 · 2027년 2월 졸업예정자 지원 가능 · 방사선사 면허(예정) · 서류→AI인적성→면접→채용검진 · 본문에는 '12월 27일(월) 17:00'로 적혀 있어 날짜 표기 차이 있음(접수기간 표시는 12.28)",
+      "url": "https://gilhospital.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275915",
+      "site": "https://gilhospital.recruiter.co.kr/"
+    },
+    {
+      "org": "영남대학교병원",
+      "kind": "대학병원",
+      "field": "심장혈관센터 방사선사 (정규직 신규)",
+      "type": "정규직",
+      "region": "대구",
+      "place": "대구 남구",
+      "dept": "혈관조영",
+      "start": "2026-12-17",
+      "deadline": "2026-12-28",
+      "note": "오전 10시 마감 · 전문대 이상 방사선학 관련학과 졸업·면허 필수 · 전 학년 평점 3.0/4.5 이상 · 인성검사·실무·경영진 면접 · 입사 2027.3.1",
+      "url": "https://yumc.ac.kr/apply/web/recruit/RecruitView.do?annum=1397",
+      "site": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do"
+    },
+    {
+      "org": "영남대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (정규직 신규)",
+      "type": "정규직",
+      "region": "대구",
+      "place": "대구 남구",
+      "dept": "영상의학과",
+      "start": "2026-12-17",
+      "deadline": "2026-12-28",
+      "note": "오전 10시 마감 · 전문대 이상 방사선학 관련학과 졸업·면허 필수 · 전 학년 평점 3.0/4.5 이상 · 인성검사·실무·경영진 면접 · 입사 2027.3.1",
+      "url": "https://yumc.ac.kr/apply/web/recruit/RecruitView.do?annum=1396",
+      "site": "https://yumc.ac.kr/apply/web/recruit/RecruitList.do"
     },
     {
       "org": "원주세브란스기독병원",
@@ -488,6 +555,34 @@
       "note": "유방갑상선초음파실 오픈 충원 · 상근(08:00-17:00) · 신입/경력 · 방사선사 면허 필수 · 유방·갑상선 초음파검사 경력자 우대",
       "url": "https://ish-recruiter.recruiter.co.kr/career/jobs/137998",
       "site": "https://ish-recruiter.recruiter.co.kr/"
+    },
+    {
+      "org": "울산대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 정규직 방사선사",
+      "type": "정규직",
+      "region": "울산",
+      "place": "울산 동구",
+      "dept": "영상의학과",
+      "start": "2026-12-22",
+      "deadline": "2027-01-04",
+      "note": "「영상의학팀 정규직 방사선사 채용」(채용사이트 입사지원 목록에서 선택) · 방사선사 면허 또는 2027년 2월 취득 예정자 · 일반촬영·CT·MRI·혈관조영 등 · 교대·당직·주말 근무 · 서류발표 2027.1.7",
+      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
+      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
+    },
+    {
+      "org": "울산대학교병원",
+      "kind": "대학병원",
+      "field": "핵의학팀 정규직 방사선사",
+      "type": "정규직",
+      "region": "울산",
+      "place": "울산 동구",
+      "dept": "핵의학과",
+      "start": "2026-12-22",
+      "deadline": "2027-01-04",
+      "note": "「핵의학팀 정규직 방사선사 채용」(채용사이트 입사지원 목록에서 선택) · 방사선사 면허 또는 2027년 2월 취득 예정자 · 감마영상·PET-CT·RI 치료 · RI취급 일반면허 필수 · 서류발표 2027.1.7",
+      "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
+      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
     },
     {
       "org": "영남대학교영천병원",
