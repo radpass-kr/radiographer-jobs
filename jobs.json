@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 21:58",
+  "updated": "2026-12-25 07:51",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -72,20 +72,6 @@
     "강원특별자치도영월의료원": "https://www.youngwol.org/bbs/board.php?bo_table=info_05"
   },
   "jobs": [
-    {
-      "org": "고려대학교 안암병원",
-      "kind": "대학병원",
-      "field": "영상의학과(일반촬영) 계약직 방사선사",
-      "type": "계약직",
-      "region": "서울",
-      "place": "서울 성북구",
-      "dept": "영상의학과",
-      "start": "2026-12-18",
-      "deadline": "2026-12-24",
-      "note": "오후 3시 마감 · 공고 26-251 · 근무기간 입사일~2027.8.14 · 주간 및 야간 근무 가능자 · 종합병원 이상 1년 이상 경력 우대",
-      "url": "https://kumc.recruiter.co.kr/career/jobs/137818",
-      "site": "https://kumc.recruiter.co.kr/career/home"
-    },
     {
       "org": "세브란스병원",
       "kind": "대학병원",
@@ -473,6 +459,20 @@
       "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지 · 상급종합병원급 이상 관련 경력 6개월 이상 우대",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
       "site": "https://ywmc.recruiter.co.kr/"
+    },
+    {
+      "org": "칠곡경북대학교병원",
+      "kind": "대학병원",
+      "field": "방사선사 (2026년 12월 5차 임시직원, 대체인력)",
+      "type": "임시직",
+      "sub": "대체인력",
+      "region": "대구",
+      "place": "대구 북구",
+      "start": "2026-12-25",
+      "deadline": "2026-12-30",
+      "note": "여러 직종 통합 공고(방사선사·업무보조·보안·청소, 전체 5명) · 방사선사 인원·부서는 원문 확인 · 방사선사 면허 소지자 · 계약직(비정규직) 대체인력 · 마감 시각은 원문 확인(오후 1시 마감일 수 있음)",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308384",
+      "site": "https://www.knuch.kr/content/04info/11_01.asp"
     },
     {
       "org": "분당서울대학교병원",
