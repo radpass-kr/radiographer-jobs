@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 15:17",
+  "updated": "2026-12-24 21:58",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -571,6 +571,21 @@
       "note": "「핵의학팀 정규직 방사선사 채용」(채용사이트 입사지원 목록에서 선택) · 방사선사 면허 또는 2027년 2월 취득 예정자 · 감마영상·PET-CT·RI 치료 · RI취급 일반면허 필수 · 서류발표 2027.1.7",
       "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
       "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
+    },
+    {
+      "org": "부산대학교병원",
+      "kind": "대학병원",
+      "field": "방사선종양학과 보건직 방사선사 (계약직, 휴직대체)",
+      "type": "계약직",
+      "sub": "휴직대체",
+      "region": "부산",
+      "place": "부산 서구",
+      "dept": "방사선종양학과",
+      "start": "2026-12-24",
+      "deadline": "2027-01-07",
+      "note": "여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 인원은 원문 확인 · 방사선사 면허 필수 · 마감 시각은 원문 확인(언론 보도상 오전 10시 마감) · 원문: 부산대병원 채용사이트 공고",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=308330",
+      "site": "https://pnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275939"
     },
     {
       "org": "양산부산대학교병원",
