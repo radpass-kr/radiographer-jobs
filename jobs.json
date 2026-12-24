@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 13:51",
+  "updated": "2026-12-24 14:19",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -67,7 +67,9 @@
     "원광대학교병원": "https://eirb.wkuh.org/recruit/jobs/recruit_notice.do?recruit_type=list&sh_rc_type=validity",
     "대구가톨릭대학교병원": "https://www.dcmc.co.kr/content/07community/01_05.asp",
     "동아대학교병원": "https://www.damc.or.kr/05/03_2017.php",
-    "강릉아산병원": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
+    "강릉아산병원": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080",
+    "순천향대학교 부천병원": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList",
+    "강원특별자치도영월의료원": "https://www.youngwol.org/bbs/board.php?bo_table=info_05"
   },
   "jobs": [
     {
@@ -529,6 +531,20 @@
       "site": "https://ish-recruiter.recruiter.co.kr/"
     },
     {
+      "org": "강원특별자치도영월의료원",
+      "kind": "의료원",
+      "field": "영상의학실 방사선사 (계약직 8급, 육아휴직 대체, 재공고)",
+      "type": "계약직",
+      "sub": "육아휴직 대체",
+      "region": "강원",
+      "place": "강원 영월군",
+      "dept": "영상의학과",
+      "start": "2026-12-23",
+      "deadline": "2027-01-04",
+      "note": "오후 2시 마감 · 공고 제2026-261호 · 1명 · 교대근무 · 계약기간 임용일~2027.11.30 · 이메일 또는 등기우편 접수(지원서는 홈페이지 양식) · X-ray·초음파·CT·MRI",
+      "url": "https://www.youngwol.org/bbs/board.php?bo_table=info_05&wr_id=1111"
+    },
+    {
       "org": "울산대학교병원",
       "kind": "대학병원",
       "field": "영상의학팀 정규직 방사선사",
@@ -557,6 +573,20 @@
       "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
     },
     {
+      "org": "양산부산대학교병원",
+      "kind": "대학병원",
+      "field": "영상의학과 보건직 방사선사 (계약직, 휴직대체)",
+      "type": "계약직",
+      "sub": "휴직대체",
+      "region": "경남",
+      "place": "경남 양산시",
+      "dept": "영상의학과",
+      "start": "2026-12-24",
+      "deadline": "2027-01-07",
+      "note": "오전 10시 마감 · 여러 직종 통합 공고(2026년도 12월 블라인드 공개채용 계약직) · 방사선사 1명 · 방사선사 면허 필수 · 근무기간 2027.2.22~2028.4.17 · 주5일 40시간, 야간 및 휴일 근무 가능자 · 영상의학기술팀",
+      "url": "https://pnuyh.recruiter.co.kr/career/jobs/138393"
+    },
+    {
       "org": "영남대학교영천병원",
       "kind": "대학병원",
       "field": "방사선사 (기간제 계약직 수시모집)",
@@ -567,6 +597,20 @@
       "deadline": "2027-01-15",
       "note": "수시모집 · 채용 시 조기 마감 가능, 상세요강은 고용24 원문 확인",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5737760/Ext?siteCode=WN"
+    },
+    {
+      "org": "순천향대학교 부천병원",
+      "kind": "대학병원",
+      "field": "검진팀 계약직 방사선사 (4시간 근무자)",
+      "type": "계약직",
+      "sub": "단시간(오전 4시간)",
+      "region": "경기",
+      "place": "경기 부천시",
+      "dept": "건강검진",
+      "start": "2026-10-29",
+      "deadline": "2027-01-31",
+      "note": "「검진팀 계약직 방사선사(4시간 근무자) 채용공고」(채용사이트 목록에서 선택) · 서류접수 채용 시까지(시스템 마감 2027.1.31, 조기 마감 가능) · 08:00~12:00 · 흉부촬영·골밀도 검사 · 계약기간 채용일로부터 1년 · 월 1,687,930원(세전) · 방사선사 면허 필수",
+      "url": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
     }
   ]
 }
