@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 13:49",
+  "updated": "2026-12-25 17:06",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -275,6 +275,20 @@
       "site": "https://paik.recruiter.co.kr/"
     },
     {
+      "org": "강릉아산병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (기간직)",
+      "type": "기간직",
+      "region": "강원",
+      "place": "강원 강릉시",
+      "dept": "영상의학과",
+      "start": "2026-12-24",
+      "deadline": "2026-12-29",
+      "note": "오전 10시 마감 · 약 5개월 기간직 · 방사선사 면허·경력무관 · 영상의학과 검사 업무 · 1일 8시간(08:30~17:30) 주40시간, 주말·공휴일 근무 있음 · 서류→면접 · 조기마감 가능",
+      "url": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/view.do?mCode=MN080&recruit_seq=1394",
+      "site": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
+    },
+    {
       "org": "동국대학교일산병원",
       "kind": "대학병원",
       "field": "방사선종양학과 계약직 방사선사",
@@ -347,6 +361,20 @@
       "field": "방사선종양학과 보건직(방사선치료) 방사선사 (대체근로자)",
       "dept": "방사선종양학과",
       "note": "오후 5시 마감 · 여러 직종 통합 공고(2026년 12월 화순전남대학교병원 직원(대체근로자) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 계약기간 2027.2.12~2028.1.11 · 전형 상세는 첨부 공고문 확인"
+    },
+    {
+      "org": "가천대길병원",
+      "kind": "대학병원",
+      "field": "핵의학팀 방사선사 (계약직)",
+      "type": "계약직",
+      "region": "인천",
+      "place": "인천 남동구",
+      "dept": "핵의학과",
+      "start": "2026-12-24",
+      "deadline": "2026-12-30",
+      "note": "오후 5시 마감 · 2027년 2월 졸업예정자 지원 가능 · 방사선사 면허증 보유자 · 서류→AI인적성→면접→채용검진",
+      "url": "https://gilhospital.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276371",
+      "site": "https://gilhospital.recruiter.co.kr/"
     },
     {
       "org": "가톨릭대학교 은평성모병원",
@@ -470,8 +498,8 @@
       "place": "대구 북구",
       "start": "2026-12-25",
       "deadline": "2026-12-30",
-      "note": "여러 직종 통합 공고(방사선사·업무보조·보안·청소, 전체 5명) · 방사선사 인원·부서는 원문 확인 · 방사선사 면허 소지자 · 계약직(비정규직) 대체인력 · 마감 시각은 원문 확인(오후 1시 마감일 수 있음)",
-      "url": "https://job.alio.go.kr/recruitview.do?idx=308384",
+      "note": "오후 1시 마감 · 여러 직종 통합 공고(방사선사·업무보조·보안·청소) · 방사선사 인원·부서는 첨부 공고문 확인 · 방사선사 면허 소지자 · 계약직(비정규직) 대체인력",
+      "url": "https://knuh.recruiter.co.kr/career/jobs/138507",
       "site": "https://www.knuch.kr/content/04info/11_01.asp"
     },
     {
@@ -583,9 +611,9 @@
       "dept": "방사선종양학과",
       "start": "2026-12-24",
       "deadline": "2027-01-07",
-      "note": "여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 인원은 원문 확인 · 방사선사 면허 필수 · 마감 시각은 원문 확인(언론 보도상 오전 10시 마감) · 원문: 부산대병원 채용사이트 공고",
-      "url": "https://job.alio.go.kr/recruitview.do?idx=308330",
-      "site": "https://pnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275939"
+      "note": "오전 10시 마감 · 여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 근무장소 방사선종양학과 · 근무기간 2027.2.1~2028.2.17(휴직대체) · 주 5일 40시간 · 블라인드 채용",
+      "url": "https://pnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275939",
+      "site": "https://pnuh.recruiter.co.kr/"
     },
     {
       "org": "양산부산대학교병원",
