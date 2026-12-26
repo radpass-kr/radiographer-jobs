@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 13:50",
+  "updated": "2026-12-26 16:15",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -289,6 +289,20 @@
       "site": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
     },
     {
+      "org": "강북삼성병원",
+      "kind": "대학병원",
+      "field": "수원종합건진센터 방사선사 (계약직)",
+      "type": "계약직",
+      "sub": "계약기간 2027-11-30까지",
+      "region": "경기",
+      "place": "수원",
+      "dept": "건강검진",
+      "start": "2026-12-23",
+      "deadline": "2026-12-29",
+      "note": "근무지 수원종합건진센터 · 경력 무관",
+      "url": "https://kbsmcrecruit.ninehire.site/job_posting/qXLiJLxQ"
+    },
+    {
       "org": "동국대학교일산병원",
       "kind": "대학병원",
       "field": "방사선종양학과 계약직 방사선사",
@@ -487,6 +501,20 @@
       "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지 · 상급종합병원급 이상 관련 경력 6개월 이상 우대",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
       "site": "https://ywmc.recruiter.co.kr/"
+    },
+    {
+      "org": "의정부을지대학교병원",
+      "kind": "대학병원",
+      "field": "핵의학과 방사선사 (계약직)",
+      "type": "계약직",
+      "sub": "1년 단위 계약(최대 2년)",
+      "region": "경기",
+      "place": "의정부",
+      "dept": "핵의학과",
+      "start": "2026-12-24",
+      "deadline": "2026-12-30",
+      "note": "오후 4시 마감 · 온라인 접수(을지재단 채용시스템)",
+      "url": "https://www.uemc.ac.kr/info/info_pg06_05.jsp?board_code=BOARD_4&board_sequence=25652"
     },
     {
       "org": "칠곡경북대학교병원",
