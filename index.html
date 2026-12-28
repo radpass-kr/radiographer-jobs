@@ -54,6 +54,14 @@
   .depts button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
   .depts button .n{font-size:.8em;opacity:.75;margin-left:.25rem}
   .tag.dept{background:#fff3e0;color:#9a5300}
+  .tag.grad{background:var(--ok-soft);color:var(--ok);font-weight:700}
+  .tag.nograd{background:var(--warn-soft);color:var(--warn)}
+  .gradbar{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:center;margin:0 0 .7rem}
+  .gradbar button{border:1px solid var(--ok);background:#fff;color:var(--ok);border-radius:999px;padding:.4rem .9rem;font:inherit;font-size:.92rem;font-weight:600;cursor:pointer}
+  .gradbar button:hover{background:var(--ok-soft)}
+  .gradbar button[aria-pressed="true"]{background:var(--ok);color:#fff}
+  .gradbar .n{font-size:.8em;opacity:.8;margin-left:.25rem}
+  .gradbar .hint{color:var(--muted);font-size:.82rem}
   .controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem;margin-bottom:1rem}
   .controls input[type=search]{flex:1 1 240px;padding:.55rem .7rem;border:1px solid var(--line);border-radius:8px;font:inherit}
   .controls select{padding:.5rem .6rem;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
@@ -144,6 +152,10 @@
   </a>
 
   <div class="depts" role="group" aria-label="부서별 보기" id="depts"></div>
+  <div class="gradbar">
+    <button type="button" id="gradBtn" aria-pressed="false">🎓 졸업예정자 지원 가능<span class="n" id="gradN">0</span></button>
+    <span class="hint">공고에서 졸업(면허 취득)예정자 지원이 확인된 것만 보여요. 표시가 없는 공고는 원문을 확인하세요.</span>
+  </div>
 
   <div class="controls">
     <input type="search" id="q" placeholder="병원명, 부서(CT·MRI·핵의학·초음파 등) 검색" aria-label="검색">
@@ -231,6 +243,7 @@
    type: "정규직" / "계약직" / "기간제" / "임시직" / "파트타임" 등
    sub:  "대체"가 들어가면 휴직·육아휴직 대체로 분류, "전환"이 들어가면 정규직 전환형으로 분류
    dept: (선택) "영상의학과"/"초음파"/"혈관조영"/"핵의학과"/"방사선종양학과"/"건강검진"/"기타" — 없으면 채용 분야 글자로 자동 분류
+   grad: (선택) 졸업예정자 지원 "가능"/"불가" — 없으면 note의 "졸업예정자 지원 가능/불가", "졸업(예정)", "면허 취득예정" 글자로 자동 분류, 그런 글자도 없으면 표시 안 함
    start, deadline: "YYYY-MM-DD"  (updated는 "YYYY-MM-DD HH:MM" 형식, 시간 생략 가능)
    url:  공고 글 주소 ("공고 보기" 버튼)
    sites: 병원 이름 → 채용 홈페이지 주소 ("채용사이트 가기" 버튼)
@@ -277,10 +290,22 @@ function deptOf(j){
   if (/영상|CT|MRI|일반촬영/i.test(t)) return "영상의학과";
   return "기타";
 }
+/* 졸업예정자 지원: "가능" / "불가" / ""(공고에 언급 없음) */
+function gradOf(j){
+  if (j.grad) return j.grad;
+  const t=`${j.field} ${j.note||""}`;
+  if (/예정자?\)?[^·]{0,8}(불가|제외)|기졸업자/.test(t)) return "불가";
+  if (/졸업\s*\(?\s*예정|취득\s*\(?\s*예정|면허\s*\(\s*예정/.test(t)) return "가능";
+  return "";
+}
+let GRAD=false;
+$("gradBtn").addEventListener("click",()=>{ GRAD=!GRAD; $("gradBtn").setAttribute("aria-pressed",String(GRAD)); drawDepts(); render(); });
 let DEPT="";
 function drawDepts(){
-  const cnt={}; JOBS.forEach(j=>{ if(dleft(j)>=0){ const d=deptOf(j); cnt[d]=(cnt[d]||0)+1; } });
-  const all=JOBS.filter(j=>dleft(j)>=0).length;
+  $("gradN").textContent=JOBS.filter(j=>dleft(j)>=0 && gradOf(j)==="가능").length;
+  const pool=GRAD?JOBS.filter(j=>gradOf(j)==="가능"):JOBS;
+  const cnt={}; pool.forEach(j=>{ if(dleft(j)>=0){ const d=deptOf(j); cnt[d]=(cnt[d]||0)+1; } });
+  const all=pool.filter(j=>dleft(j)>=0).length;
   $("depts").innerHTML=[["","전체",all],...DEPTS.map(d=>[d,d,cnt[d]||0])]
     .map(([v,l,n])=>`<button type="button" data-dept="${v}" aria-pressed="${DEPT===v}">${l}<span class="n">${n}</span></button>`).join("");
   $("depts").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ DEPT=b.dataset.dept; drawDepts(); render(); }));
@@ -304,6 +329,7 @@ function render(){
   list = list.filter(j=>{
     if (hide && j.left<0) return false;
     if (k && j.kind!==k) return false;
+    if (GRAD && gradOf(j)!=="가능") return false;
     if (DEPT && deptOf(j)!==DEPT) return false;
     if (r && j.region!==r) return false;
     if (t && typeGroup(j)!==t) return false;
@@ -324,7 +350,7 @@ function render(){
     else badge=`<span class="dday ${j.left<=3?"soon":"open"}">D-${j.left}</span>`;
     return `<tr class="${j.left<0?"is-closed":""}">
       <td data-label="기관"><div class="org">${esc(j.org)}</div><span class="tag">${esc(j.kind)}</span></td>
-      <td data-label="채용 분야">${esc(j.field)}<div><span class="tag dept">${esc(deptOf(j))}</span><span class="tag type">${esc(j.type)}</span>${j.sub?`<span class="tag type">${esc(j.sub)}</span>`:""}</div>${j.note?`<div class="note">${esc(j.note)}</div>`:""}</td>
+      <td data-label="채용 분야">${esc(j.field)}<div><span class="tag dept">${esc(deptOf(j))}</span><span class="tag type">${esc(j.type)}</span>${j.sub?`<span class="tag type">${esc(j.sub)}</span>`:""}${gradOf(j)==="가능"?'<span class="tag grad">🎓 졸업예정자 가능</span>':gradOf(j)==="불가"?'<span class="tag nograd">졸업예정자 불가</span>':""}</div>${j.note?`<div class="note">${esc(j.note)}</div>`:""}</td>
       <td data-label="근무지"><span class="tag reg">${esc(j.region)}</span> ${esc(j.place)}</td>
       <td data-label="접수 마감">${fmt(j.deadline)} ${badge}<div class="note">접수 시작 ${fmt(j.start)}</div></td>
       <td data-label="바로가기" class="links-cell">${linkCell(j)}</td>
