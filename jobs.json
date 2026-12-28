@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 14:39",
+  "updated": "2026-12-28 15:16",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -12,7 +12,7 @@
     "가톨릭대학교 은평성모병원": "https://recruit.cmcnu.or.kr/cmcep/index.do",
     "가톨릭대학교 의정부성모병원": "https://recruit.cmcnu.or.kr/cmcujb/index.do",
     "경희의료원": "https://recruit.incruit.com/khmc",
-    "단국대학교병원": "https://www.dkuh.co.kr/html_2016/",
+    "단국대학교병원": "https://www.dkuh.co.kr/board5/bbs/board?bo_table=01_03_05",
     "삼성서울병원": "https://www.samsunghospital.com/home/recruit/main.do",
     "한양대학교병원": "https://hyumc.recruiter.co.kr/",
     "분당서울대학교병원": "https://snubh.recruiter.co.kr/app/jobnotice/list",
@@ -24,7 +24,7 @@
     "인제대학교 일산백병원": "https://ilsan.paik.ac.kr/ilsan/user/job/list.do?menuNo=900101",
     "건국대학교 충주병원": "https://www.kuh.co.kr/bbs/data/list.do?per_menu_idx=51&tabCnt=3&menu_idx=134",
     "원광대학교 산본병원": "https://www.wmcsb.co.kr/",
-    "충청북도청주의료원": "https://www.cjmc.or.kr/n_sub3_2_list.php?mm=3",
+    "충청북도청주의료원": "https://www.cjmc.or.kr/bbs/board.php?bo_table=recurit_new",
     "경상북도김천의료원": "https://gcmc.recruiter.co.kr/career/home",
     "충남대학교병원": "https://cnuhinsa.recruiter.co.kr/career/home",
     "강원특별자치도원주의료원": "https://www.kwmc.or.kr/comm/recruit.html",
@@ -84,7 +84,8 @@
       "deadline": "2026-12-28",
       "note": "오후 5시 마감 · 2027년 2월 졸업예정자 지원 가능 · 방사선사 면허(예정) · 서류→AI인적성→면접→채용검진 · 본문에는 '12월 27일(월) 17:00'로 적혀 있어 날짜 표기 차이 있음(접수기간 표시는 12.28)",
       "url": "https://gilhospital.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275915",
-      "site": "https://gilhospital.recruiter.co.kr/"
+      "site": "https://gilhospital.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "영남대학교병원",
@@ -167,9 +168,10 @@
       "dept": "방사선종양학과",
       "start": "2026-12-23",
       "deadline": "2026-12-29",
-      "note": "오후 5시 마감 · 정규대학 졸업·방사선사 면허(취득예정 포함) 필수 · 방사선치료 분야 경력자 우대 · 서류발표 2027.1.6 · 면접 2027.1.11 · 임용 2027.2.1 예정 · 지원은 공고의 '입사지원 바로가기'(그리팅)",
+      "note": "오후 5시 마감 · 정규대학 졸업·방사선사 면허(취득예정자 포함) 필수 · 졸업예정자 지원 가능 · 방사선치료 분야 경력자 우대 · 서류발표 2027.1.6 · 면접 2027.1.11 · 임용 2027.2.1 예정 · 지원은 공고의 '입사지원 바로가기'(그리팅)",
       "url": "https://www.dumc.or.kr/is/board/commBoardRecruitView.do?no=117194&page=1",
-      "site": "https://www.dumc.or.kr/is/board/commBoardRecruitList.do?page=1"
+      "site": "https://www.dumc.or.kr/is/board/commBoardRecruitList.do?page=1",
+      "grad": "가능"
     },
     {
       "org": "인제대학교 상계백병원",
@@ -243,7 +245,8 @@
       "deadline": "2026-12-30",
       "note": "오후 5시 마감 · 2027년 2월 졸업예정자 지원 가능 · 방사선사 면허증 보유자 · 서류→AI인적성→면접→채용검진",
       "url": "https://gilhospital.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276371",
-      "site": "https://gilhospital.recruiter.co.kr/"
+      "site": "https://gilhospital.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "가톨릭대학교 은평성모병원",
@@ -285,7 +288,8 @@
       "field": "심장전기생리학검사파트 계약직 방사선사",
       "dept": "기타",
       "note": "오전 9시 마감 · 전문계약직 · 계약기간 1년(2027.1.11 입사 예정) · 부정맥 검사·시술 지원, 당직 · 2027년 졸업예정자 지원 불가",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1"
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10037&cPage=1",
+      "grad": "불가"
     },
     {
       "org": "서울아산병원",
@@ -311,9 +315,10 @@
       "dept": "영상의학과",
       "start": "2026-12-23",
       "deadline": "2026-12-30",
-      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지 · 상급종합병원급 이상 관련 경력 6개월 이상 우대",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 공고문에 ○명으로만 표기(미정) · 대학 관련학과 졸업(예정)·면허 소지 · 졸업예정자는 면허 취득 조건부 지원 가능(임용일까지 미취득 시 채용 취소) · 상급종합병원급 이상 관련 경력 6개월 이상 우대 · 필기(영어·상식·인적성) 2027.1.16 · 면접 2027.2.4~5 · 신규임용 2027.3.1 예정 · 신규채용으로 경력 미인정",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
-      "site": "https://ywmc.recruiter.co.kr/"
+      "site": "https://ywmc.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "원주세브란스기독병원",
@@ -325,9 +330,10 @@
       "dept": "방사선종양학과",
       "start": "2026-12-23",
       "deadline": "2026-12-30",
-      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 공고문에 ○명으로만 표기(미정) · 대학 관련학과 졸업(예정)·면허 소지 · 졸업예정자는 면허 취득 조건부 지원 가능(임용일까지 미취득 시 채용 취소) · 필기(영어·상식·인적성) 2027.1.16 · 면접 2027.2.4~5 · 신규임용 2027.3.1 예정 · 신규채용으로 경력 미인정",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
-      "site": "https://ywmc.recruiter.co.kr/"
+      "site": "https://ywmc.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "원주세브란스기독병원",
@@ -339,9 +345,10 @@
       "dept": "핵의학과",
       "start": "2026-12-23",
       "deadline": "2026-12-30",
-      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 공고문에 ○명으로만 표기(미정) · 대학 관련학과 졸업(예정)·면허 소지 · 졸업예정자는 면허 취득 조건부 지원 가능(임용일까지 미취득 시 채용 취소) · 필기(영어·상식·인적성) 2027.1.16 · 면접 2027.2.4~5 · 신규임용 2027.3.1 예정 · 신규채용으로 경력 미인정",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
-      "site": "https://ywmc.recruiter.co.kr/"
+      "site": "https://ywmc.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "원주세브란스기독병원",
@@ -353,9 +360,10 @@
       "dept": "기타",
       "start": "2026-12-23",
       "deadline": "2026-12-30",
-      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 원문 확인 · 대학 관련학과 졸업(예정)·면허 소지 · 상급종합병원급 이상 관련 경력 6개월 이상 우대",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(2027회계연도 일반직(정규직) 신규 채용) · 방사선사 인원은 공고문에 ○명으로만 표기(미정) · 대학 관련학과 졸업(예정)·면허 소지 · 졸업예정자는 면허 취득 조건부 지원 가능(임용일까지 미취득 시 채용 취소) · 상급종합병원급 이상 관련 경력 6개월 이상 우대 · 필기(영어·상식·인적성) 2027.1.16 · 면접 2027.2.4~5 · 신규임용 2027.3.1 예정 · 신규채용으로 경력 미인정",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275961",
-      "site": "https://ywmc.recruiter.co.kr/"
+      "site": "https://ywmc.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "의정부을지대학교병원",
@@ -381,7 +389,7 @@
       "place": "대구 북구",
       "start": "2026-12-25",
       "deadline": "2026-12-30",
-      "note": "오후 1시 마감 · 여러 직종 통합 공고(방사선사·업무보조·보안·청소) · 방사선사 2명 · 방사선종양학과 근무, 방사선치료 업무 · (필수) 방사선사 면허 · 임시직(대체인력) · 근무기간 등 세부는 첨부 공고문 확인",
+      "note": "오후 1시 마감 · 여러 직종 통합 공고(방사선사·업무보조·보안·청소) · 방사선사 2명 · 방사선종양학과 근무, 방사선치료 업무 · (필수) 방사선사 면허 · 임시직(대체인력) · 합격순위에 따라 1순위 임용일~1년(파견 대체), 2순위 임용일~2027.6.30(사직 대체) · 임용예정 2027년 1월 · 통상근무 08:30~17:30 주5일 · 세전 약 305만원/월 · 면허 합격증으로 갈음 불가",
       "url": "https://knuh.recruiter.co.kr/career/jobs/138507",
       "site": "https://www.knuch.kr:442/content/04info/11_01.asp",
       "dept": "방사선종양학과"
@@ -398,7 +406,8 @@
       "deadline": "2026-12-31",
       "note": "여러 직종 통합 공고(26년 12월 직원(계약보건직_신입)) · 방사선사 1명 · 방사선사 면허·업무경험 6개월 이상 필수 · 졸업예정자 지원 불가(마감일 기준 기졸업자·면허 소지자만) · 계약기간 약 8개월 · 시차출퇴근·주말근무 가능자 · 직무적성검사 포함",
       "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275748",
-      "site": "https://snubh.recruiter.co.kr/app/jobnotice/list"
+      "site": "https://snubh.recruiter.co.kr/app/jobnotice/list",
+      "grad": "불가"
     },
     {
       "org": "세브란스병원",
@@ -437,9 +446,11 @@
       "place": "경북 안동시",
       "start": "2026-12-22",
       "deadline": "2027-01-02",
-      "note": "오후 5시 마감 · 1명 · 채용공고 제2026-78호 · 상세는 첨부 공고문 확인",
+      "note": "오후 5시 마감 · 1명 · 채용공고 제2026-78호 · 영상의학과 근무, 방사선사 업무 · 방사선사 면허 필수 · 주 5일 상근 · 임용 2027년 1월 이후 예정 · 서류→블라인드 면접",
       "url": "https://amc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275938",
-      "site": "https://amc.recruiter.co.kr/"
+      "site": "https://amc.recruiter.co.kr/",
+      "dept": "영상의학과",
+      "sub": "육아휴직 대체"
     },
     {
       "org": "인하대학교병원",
@@ -454,7 +465,8 @@
       "deadline": "2027-01-03",
       "note": "오전 9시 마감 · 심혈관촬영실 업무 · 계약 1년 후 평가에 따라 연장 또는 정규직 전환 기회 · 방사선사 면허(2027년 2월 졸업예정자 지원 가능) · On Call 근무 가능자 필수 · 서류→AI역량검사→대면면접",
       "url": "https://inhauh.recruiter.co.kr/career/jobs/138279",
-      "site": "https://inhauh.recruiter.co.kr/"
+      "site": "https://inhauh.recruiter.co.kr/",
+      "grad": "가능"
     },
     {
       "org": "가톨릭관동대학교 국제성모병원",
@@ -511,7 +523,8 @@
       "deadline": "2027-01-04",
       "note": "「영상의학팀 정규직 방사선사 채용」(채용사이트 입사지원 목록에서 선택) · 방사선사 면허 또는 2027년 2월 취득 예정자 · 일반촬영·CT·MRI·혈관조영 등 · 교대·당직·주말 근무 · 서류발표 2027.1.7",
       "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
-      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
+      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
+      "grad": "가능"
     },
     {
       "org": "울산대학교병원",
@@ -525,7 +538,8 @@
       "deadline": "2027-01-04",
       "note": "「핵의학팀 정규직 방사선사 채용」(채용사이트 입사지원 목록에서 선택) · 방사선사 면허 또는 2027년 2월 취득 예정자 · 감마영상·PET-CT·RI 치료 · RI취급 일반면허 필수 · 서류발표 2027.1.7",
       "url": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
-      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit"
+      "site": "https://recruit.uuh.ulsan.kr:8443/uuhrecruit",
+      "grad": "가능"
     },
     {
       "org": "울산대학교병원",
@@ -568,9 +582,10 @@
       "dept": "방사선종양학과",
       "start": "2026-12-24",
       "deadline": "2027-01-07",
-      "note": "오전 10시 마감 · 여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 근무장소 방사선종양학과 · 근무기간 2027.2.1~2028.2.17(휴직대체) · 주 5일 40시간 · 블라인드 채용",
+      "note": "오전 10시 마감 · 여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 근무장소 방사선종양학과 · 근무기간 2027.2.1~2028.2.17(휴직대체) · 주 5일 40시간 · 블라인드 채용 · 면허·학위 취득예정자 지원 불가(접수마감일 기준 자격 충족 필요)",
       "url": "https://pnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275939",
-      "site": "https://pnuh.recruiter.co.kr/"
+      "site": "https://pnuh.recruiter.co.kr/",
+      "grad": "불가"
     },
     {
       "org": "양산부산대학교병원",
