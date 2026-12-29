@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 14:50",
+  "updated": "2026-12-29 15:16",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -72,20 +72,6 @@
     "강원특별자치도영월의료원": "https://www.youngwol.org/bbs/board.php?bo_table=info_05"
   },
   "jobs": [
-    {
-      "org": "강릉아산병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선사 (기간직)",
-      "type": "기간직",
-      "region": "강원",
-      "place": "강원 강릉시",
-      "dept": "영상의학과",
-      "start": "2026-12-24",
-      "deadline": "2026-12-29",
-      "note": "오전 10시 마감 · 약 5개월 기간직 · 방사선사 면허·경력무관 · 영상의학과 검사 업무 · 1일 8시간(08:30~17:30) 주40시간, 주말·공휴일 근무 있음 · 서류→면접 · 조기마감 가능",
-      "url": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/view.do?mCode=MN080&recruit_seq=1394",
-      "site": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
-    },
     {
       "org": "강북삼성병원",
       "kind": "대학병원",
@@ -337,6 +323,20 @@
       "dept": "방사선종양학과"
     },
     {
+      "org": "강릉아산병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (기간직)",
+      "type": "기간직",
+      "region": "강원",
+      "place": "강원 강릉시",
+      "dept": "영상의학과",
+      "start": "2026-12-24",
+      "deadline": "2026-12-31",
+      "note": "오후 2시 마감(12/31로 기간 연장) · 약 5개월 기간직 · 방사선사 면허·경력무관 · 영상의학과 검사 업무 · 1일 8시간(08:30~17:30) 주40시간, 주말·공휴일 근무 있음 · 서류→면접 · 조기마감 가능",
+      "url": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/view.do?mCode=MN080&recruit_seq=1394",
+      "site": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
+    },
+    {
       "org": "분당서울대학교병원",
       "kind": "대학병원",
       "field": "영상의학과 계약보건직 방사선사",
@@ -584,6 +584,20 @@
       "note": "오후 2시 마감 · 재공고(12/28 13:00 접수 시작) · C-arm 시술 보조 · 주 2회(화·목) 1일 7시간 · 채용 시~1년(최대 1년 연장 가능) · 대학 관련학과 졸업·방사선사 면허 · 유관 경력 우대 · 서류→면접",
       "url": "https://ywmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276441",
       "site": "https://ywmc.recruiter.co.kr/"
+    },
+    {
+      "org": "이대목동병원",
+      "kind": "대학병원",
+      "field": "방사선종양학과 계약직 방사선사",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 양천구",
+      "dept": "방사선종양학과",
+      "start": "2026-12-29",
+      "deadline": "2027-01-04",
+      "note": "「[목동병원] 방사선종양학과 계약직 방사선사 공개채용 공고」 · 인원 0명(원문 표기) · 방사선사 면허 소지자·방사선치료 경력 보유자 · 목동병원·서울병원 타 공고와 중복지원 불가 · 온라인 접수(이화의료원 채용사이트)",
+      "url": "https://mokdong.eumc.ac.kr/m/intro/recrut/view.do?bbs_no=32148&page=1&bid_status=I",
+      "site": "https://eumc.applyin.co.kr/jobs/24098"
     },
     {
       "org": "부산대학교병원",
