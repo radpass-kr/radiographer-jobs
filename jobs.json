@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 15:16",
+  "updated": "2026-12-29 21:49",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -613,6 +613,21 @@
       "note": "오전 10시 마감 · 여러 직종 통합 공고(계약직(보건직,시설직) 공개채용) · 방사선사 1명 · 방사선사 면허 필수 · 근무장소 방사선종양학과 · 근무기간 2027.2.1~2028.2.17(휴직대체) · 주 5일 40시간 · 블라인드 채용 · 면허·학위 취득예정자 지원 불가(접수마감일 기준 자격 충족 필요)",
       "url": "https://pnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275939",
       "site": "https://pnuh.recruiter.co.kr/",
+      "grad": "불가"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강남구",
+      "start": "2026-12-29",
+      "deadline": "2027-01-07",
+      "site": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+      "field": "영상의학검사실 계약직 방사선사",
+      "dept": "영상의학과",
+      "note": "오전 9시 마감 · 전문계약직 · 계약기간 1년 · CT 유경력 우대 · 2026년 이전 면허 취득자는 전년도 보수교육 이수 필요 · 2027년 졸업예정자 지원 불가",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10039&cPage=1",
       "grad": "불가"
     },
     {
