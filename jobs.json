@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 07:51",
+  "updated": "2026-12-30 13:50",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -114,6 +114,20 @@
       "dept": "방사선종양학과",
       "note": "오전 9시 마감 · 전문계약직 · 계약기간 1년(2027.1.11 입사 예정) · 치료계획 설계·선량 검증 업무",
       "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC10038&cPage=1"
+    },
+    {
+      "org": "삼성서울병원",
+      "kind": "대학병원",
+      "type": "계약직",
+      "region": "서울",
+      "place": "서울 강남구",
+      "start": "2026-12-23",
+      "deadline": "2026-12-30",
+      "site": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
+      "field": "심장전기생리학검사파트 계약직 방사선사",
+      "dept": "기타",
+      "note": "「심장전기생리학검사파트 계약직 방사선사 채용」 · 1명 · 마감 시각은 원문 확인(인크루트에 시각 표기 없음)",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000030"
     },
     {
       "org": "서울아산병원",
