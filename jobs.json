@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 13:51",
+  "updated": "2026-12-31 14:00",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -350,6 +350,20 @@
       "site": "https://eumc.applyin.co.kr/jobs/24098"
     },
     {
+      "org": "서울아산병원",
+      "kind": "대학병원",
+      "field": "영상의학팀 방사선사 (기간직, CT)",
+      "type": "기간직",
+      "region": "서울",
+      "place": "서울 송파구",
+      "dept": "영상의학과",
+      "start": "2026-12-31",
+      "deadline": "2027-01-06",
+      "note": "오후 11시 마감 · 12/31 14시 접수 시작 · 인원 0명(원문 표기) · 방사선사 면허 소지자 · 영상의학검사(CT) 업무 · 1일 8시간(07:00-16:00, 13:00-22:00), 주말근무 월 2-3회, 야간근무(17:30-익일 08:30) · 해당 업무 경력 우대 · 타부서 채용과 중복지원 불가",
+      "url": "https://recruit.amc.seoul.kr/recruit/career/view.do?seq=5617&scheduleno=20260494&pageIndex=1&codeFirst=&codeTwo=&codeThree=&searchKeyword=",
+      "site": "https://recruit.amc.seoul.kr/recruit/career/list.do"
+    },
+    {
       "org": "부산대학교병원",
       "kind": "대학병원",
       "field": "방사선종양학과 보건직 방사선사 (계약직, 휴직대체)",
@@ -438,6 +452,34 @@
       "note": "오후 5시 마감 · 여러 직종 통합 공고(2027년 1월 공무직 직원 채용) · 방사선사 1명 · 공무직 4등급(보건분야), 전일제 · 종합건강증진센터 근무 · 임용일 2027.2.1 · 방사선사 면허 필수, 응시자격은 공고 마감 기준·자격취득예정증명서 불인정(졸업예정자 지원 불가) · 블라인드 채용 · 서류(적부)→면접",
       "url": "https://cnuhinsa.recruiter.co.kr/career/jobs/138521",
       "site": "https://cnuhinsa.recruiter.co.kr/"
+    },
+    {
+      "org": "충청북도청주의료원",
+      "kind": "의료원",
+      "field": "건강검진팀 방사선사 (단기 고용직, 출산·육아휴직 대체)",
+      "type": "단기 고용직",
+      "region": "충북",
+      "place": "충북 청주시",
+      "dept": "건강검진",
+      "start": "2026-12-31",
+      "deadline": "2027-01-11",
+      "note": "오후 5시 마감 · 여러 직종 통합 공고(제26-17회 직원채용: 조리원·시설미화원·방사선사·병동도우미) · 방사선사 1명 · 건강검진팀 방사선 촬영(유방촬영·일반촬영 등) · 출산 및 육아휴직 대체(약 11개월) · 방사선사 면허 필수 · 방문 또는 우편접수(주말·공휴일 제외) · 충북 지역인재 가산점",
+      "url": "https://www.cjmc.or.kr/bbs/board.php?bo_table=recurit_new&wr_id=683",
+      "site": "https://www.cjmc.or.kr/n_sub3_2_list.php?mm=3"
+    },
+    {
+      "org": "단국대학교병원",
+      "kind": "대학병원",
+      "field": "방사선종양학과 기간제 방사선사",
+      "type": "기간제",
+      "region": "충남",
+      "place": "충남 천안시",
+      "dept": "방사선종양학과",
+      "start": "2026-12-31",
+      "deadline": "2027-01-12",
+      "note": "방사선종양학과 방사선사 업무 · 근무기간 1년 · 08:00~17:00(탄력근무 가능) · 월급여 3,056,500원 · 방사선사 면허 소지자(남자는 군필 또는 면제자) · 홈페이지 온라인 입사지원 · 서류발표 1/15, 면접 1/21, 출근예정 2027.2.1",
+      "url": "https://www.dkuh.co.kr/board5/bbs/board?bo_table=01_03_05&wr_id=13901",
+      "site": "https://www.dkuh.co.kr/board5/bbs/board?bo_table=01_03_05"
     },
     {
       "org": "영남대학교영천병원",
