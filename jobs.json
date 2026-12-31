@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 21:51",
+  "updated": "2027-01-01 07:49",
   "sites": {
     "분당차병원": "https://recruit.chamc.co.kr/",
     "세브란스병원": "https://yuhs.recruiter.co.kr/",
@@ -72,63 +72,6 @@
     "강원특별자치도영월의료원": "https://www.youngwol.org/bbs/board.php?bo_table=info_05"
   },
   "jobs": [
-    {
-      "org": "강릉아산병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선사 (기간직)",
-      "type": "기간직",
-      "region": "강원",
-      "place": "강원 강릉시",
-      "dept": "영상의학과",
-      "start": "2026-12-24",
-      "deadline": "2026-12-31",
-      "note": "오후 2시 마감(12/31로 기간 연장) · 약 5개월 기간직 · 방사선사 면허·경력무관 · 영상의학과 검사 업무 · 1일 8시간(08:30~17:30) 주40시간, 주말·공휴일 근무 있음 · 서류→면접 · 조기마감 가능",
-      "url": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/view.do?mCode=MN080&recruit_seq=1394",
-      "site": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/list.do?mCode=MN080"
-    },
-    {
-      "org": "분당서울대학교병원",
-      "kind": "대학병원",
-      "field": "영상의학과 계약보건직 방사선사",
-      "type": "계약직",
-      "region": "경기",
-      "place": "경기 성남시",
-      "dept": "영상의학과",
-      "start": "2026-12-22",
-      "deadline": "2026-12-31",
-      "note": "여러 직종 통합 공고(26년 12월 직원(계약보건직_신입)) · 방사선사 1명 · 방사선사 면허·업무경험 6개월 이상 필수 · 졸업예정자 지원 불가(마감일 기준 기졸업자·면허 소지자만) · 계약기간 약 8개월 · 시차출퇴근·주말근무 가능자 · 직무적성검사 포함",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275748",
-      "site": "https://snubh.recruiter.co.kr/app/jobnotice/list",
-      "grad": "불가"
-    },
-    {
-      "org": "세브란스병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 방사선사 (계약직, 탄력적근로시간제)",
-      "type": "계약직",
-      "sub": "탄력적근로시간제",
-      "region": "서울",
-      "place": "서울 서대문구",
-      "dept": "영상의학과",
-      "start": "2026-12-22",
-      "deadline": "2026-12-31",
-      "note": "1명 · 대학 관련학과 졸업·방사선사 면허 필수 · 주말 탄력적근로 가능자 · (상급)종합병원 영상의학과 경력 우대 · 합격 후 즉시 근무 가능자",
-      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276000",
-      "site": "https://yuhs.recruiter.co.kr/"
-    },
-    {
-      "org": "순천향대학교 구미병원",
-      "kind": "대학병원",
-      "field": "영상의학팀 계약직 방사선사",
-      "type": "계약직",
-      "region": "경북",
-      "place": "경북 구미시",
-      "dept": "영상의학과",
-      "start": "2026-12-10",
-      "deadline": "2026-12-31",
-      "note": "오후 2시 마감 · 「[구미병원] 영상의학팀 계약직 방사선사 채용공고」(채용사이트 목록에서 선택, 2차 기간연장) · 일반·응급실 촬영 · 야간근무(당직) 가능자 · 방사선사 면허 · 서류발표 2027.1.5 · 면접 2027.1.7",
-      "url": "https://jobapplication.schmc.ac.kr/recruit/biz/job/recruiteList"
-    },
     {
       "org": "경상북도안동의료원",
       "kind": "의료원",
